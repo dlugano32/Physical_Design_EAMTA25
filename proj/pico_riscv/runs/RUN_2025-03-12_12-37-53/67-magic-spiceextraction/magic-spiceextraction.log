@@ -1,0 +1,863 @@
+
+Magic 8.3 revision 489 - Compiled on Thu Aug 22 13:45:15 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/nix/store/ss2cw3sxbrwwx9jl0rrppbw4kgcmgi2n-python3-3.11.9-env/lib/python3.11/site-packages/openlane/scripts/magic/wrapper.tcl" from command line.
+> lef read /home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef
+Reading LEF data from file /home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef.
+This action cannot be undone.
+LEF read, Line 82 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 83 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 116 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 118 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 119 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 125 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 126 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 127 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 160 (Message): Unknown keyword "MINENCLOSEDAREA" in LEF file; ignoring.
+LEF read, Line 168 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 169 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 171 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 210 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 211 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 213 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 214 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 215 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 252 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 253 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read, Line 255 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file; ignoring.
+LEF read, Line 256 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; ignoring.
+LEF read, Line 257 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file; ignoring.
+LEF read, Line 294 (Message): Unknown keyword "ANTENNAMODEL" in LEF file; ignoring.
+LEF read, Line 295 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF file; ignoring.
+LEF read: Processed 801 lines.
+> lef read /home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef
+Reading LEF data from file /home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.
+This action cannot be undone.
+LEF read: Processed 278 lines.
+> lef read /home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef
+Reading LEF data from file /home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.
+This action cannot be undone.
+LEF read: Processed 56536 lines.
+> def read /home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/53-odb-cellfrequencytables/picorv32.def -noblockage -labels
+Reading DEF data from file /home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/53-odb-cellfrequencytables/picorv32.def.
+This action cannot be undone.
+  Processed 3 vias total.
+  Processed 21852 subcell instances total.
+  Processed 139 pins total.
+  Processed 2 special nets total.
+  Processed 8306 nets total.
+DEF read: Processed 187860 lines.
+Moving label "_00004_" from metal1 to via1 in cell picorv32.
+Moving label "_00013_" from metal1 to via1 in cell picorv32.
+Moving label "_00031_" from metal1 to via1 in cell picorv32.
+Moving label "_00057_" from metal1 to via1 in cell picorv32.
+Moving label "_00060_" from metal2 to via2 in cell picorv32.
+Moving label "_00062_" from metal2 to via2 in cell picorv32.
+Moving label "_00064_" from metal2 to via2 in cell picorv32.
+Moving label "_00065_" from metal2 to via2 in cell picorv32.
+Moving label "_00066_" from metal2 to via2 in cell picorv32.
+Moving label "_00069_" from metal2 to via2 in cell picorv32.
+Moving label "_00070_" from metal2 to via2 in cell picorv32.
+Moving label "_00078_" from metal1 to via1 in cell picorv32.
+Moving label "_00093_" from metal1 to via1 in cell picorv32.
+Moving label "_00094_" from metal1 to via1 in cell picorv32.
+Moving label "_00108_" from metal1 to via1 in cell picorv32.
+Moving label "_00110_" from metal1 to via1 in cell picorv32.
+Moving label "_00111_" from metal1 to via1 in cell picorv32.
+Moving label "_00113_" from metal1 to via1 in cell picorv32.
+Moving label "_00114_" from metal1 to via1 in cell picorv32.
+Moving label "_00116_" from metal1 to viali in cell picorv32.
+Moving label "_00124_" from metal1 to via1 in cell picorv32.
+Moving label "_00127_" from metal1 to via1 in cell picorv32.
+Moving label "_00128_" from metal1 to viali in cell picorv32.
+Moving label "_00129_" from metal1 to via1 in cell picorv32.
+Moving label "_00140_" from metal1 to via1 in cell picorv32.
+Moving label "_00142_" from metal1 to via1 in cell picorv32.
+Moving label "_00144_" from metal1 to via1 in cell picorv32.
+Moving label "_00150_" from metal1 to via1 in cell picorv32.
+Moving label "_00152_" from metal1 to via1 in cell picorv32.
+Moving label "_00153_" from metal1 to via1 in cell picorv32.
+Moving label "_00155_" from metal1 to via1 in cell picorv32.
+Moving label "_00156_" from metal1 to via1 in cell picorv32.
+Moving label "_00163_" from metal1 to via1 in cell picorv32.
+Moving label "_00164_" from metal1 to via1 in cell picorv32.
+Moving label "_00170_" from metal1 to via1 in cell picorv32.
+Moving label "_00178_" from metal1 to via1 in cell picorv32.
+Moving label "_00181_" from metal1 to via1 in cell picorv32.
+Moving label "_00183_" from metal1 to via1 in cell picorv32.
+Moving label "_00186_" from metal1 to via1 in cell picorv32.
+Moving label "_00192_" from metal1 to via1 in cell picorv32.
+Moving label "_00197_" from metal1 to via1 in cell picorv32.
+Moving label "_00198_" from metal1 to via1 in cell picorv32.
+Moving label "_00203_" from metal1 to via1 in cell picorv32.
+Moving label "_00204_" from metal1 to via1 in cell picorv32.
+Moving label "_00208_" from metal1 to viali in cell picorv32.
+Moving label "_00210_" from metal1 to via1 in cell picorv32.
+Moving label "_00216_" from metal1 to via1 in cell picorv32.
+Moving label "_00219_" from metal1 to via1 in cell picorv32.
+Moving label "_00224_" from metal1 to via1 in cell picorv32.
+Moving label "_00225_" from metal1 to via1 in cell picorv32.
+Moving label "_00226_" from metal1 to via1 in cell picorv32.
+Moving label "_00229_" from metal1 to via1 in cell picorv32.
+Moving label "_00236_" from metal1 to via1 in cell picorv32.
+Moving label "_00238_" from metal1 to via1 in cell picorv32.
+Moving label "_00243_" from metal1 to via1 in cell picorv32.
+Moving label "_00245_" from metal1 to via1 in cell picorv32.
+Moving label "_00246_" from metal1 to via1 in cell picorv32.
+Moving label "_00247_" from metal1 to via1 in cell picorv32.
+Moving label "_00260_" from metal1 to via1 in cell picorv32.
+Moving label "_00262_" from metal1 to via1 in cell picorv32.
+Moving label "_00264_" from metal1 to via1 in cell picorv32.
+Moving label "_00272_" from metal1 to via1 in cell picorv32.
+Moving label "_00275_" from metal1 to via1 in cell picorv32.
+Moving label "_00288_" from metal1 to via1 in cell picorv32.
+Moving label "_00291_" from metal1 to via1 in cell picorv32.
+Moving label "_00293_" from metal1 to via1 in cell picorv32.
+Moving label "_00302_" from metal1 to via1 in cell picorv32.
+Moving label "_00317_" from metal1 to via1 in cell picorv32.
+Moving label "_00318_" from metal1 to viali in cell picorv32.
+Moving label "_00321_" from metal1 to via1 in cell picorv32.
+Moving label "_00325_" from metal1 to via1 in cell picorv32.
+Moving label "_00326_" from metal1 to via1 in cell picorv32.
+Moving label "_00327_" from metal1 to via1 in cell picorv32.
+Moving label "_00339_" from metal1 to viali in cell picorv32.
+Moving label "_00343_" from metal1 to via1 in cell picorv32.
+Moving label "_00349_" from metal1 to via1 in cell picorv32.
+Moving label "_00361_" from metal1 to via1 in cell picorv32.
+Moving label "_00386_" from metal1 to via1 in cell picorv32.
+Moving label "_00389_" from metal1 to via1 in cell picorv32.
+Moving label "_00391_" from metal1 to via1 in cell picorv32.
+Moving label "_00393_" from metal1 to via1 in cell picorv32.
+Moving label "_00396_" from metal1 to via1 in cell picorv32.
+Moving label "_00399_" from metal1 to via1 in cell picorv32.
+Moving label "_00403_" from metal1 to via1 in cell picorv32.
+Moving label "_00408_" from metal1 to via1 in cell picorv32.
+Moving label "_00416_" from metal1 to via1 in cell picorv32.
+Moving label "_00419_" from metal1 to via1 in cell picorv32.
+Moving label "_00429_" from metal1 to via1 in cell picorv32.
+Moving label "_00435_" from metal1 to via1 in cell picorv32.
+Moving label "_00447_" from metal1 to via1 in cell picorv32.
+Moving label "_00448_" from metal1 to via1 in cell picorv32.
+Moving label "_00452_" from metal1 to via1 in cell picorv32.
+Moving label "_00457_" from metal1 to via1 in cell picorv32.
+Moving label "_00460_" from metal1 to viali in cell picorv32.
+Moving label "_00465_" from metal1 to via1 in cell picorv32.
+Moving label "_00467_" from metal1 to via1 in cell picorv32.
+Moving label "_00484_" from metal1 to via1 in cell picorv32.
+Moving label "_00488_" from metal1 to via1 in cell picorv32.
+Moving label "_00496_" from metal1 to via1 in cell picorv32.
+Moving label "_00500_" from metal1 to via1 in cell picorv32.
+Moving label "_00502_" from metal1 to via1 in cell picorv32.
+Moving label "_00518_" from metal1 to via1 in cell picorv32.
+Moving label "_00521_" from metal1 to via1 in cell picorv32.
+Moving label "_00525_" from metal1 to via1 in cell picorv32.
+Moving label "_00530_" from metal1 to via1 in cell picorv32.
+Moving label "_00532_" from metal1 to via1 in cell picorv32.
+Moving label "_00533_" from metal1 to via1 in cell picorv32.
+Moving label "_00540_" from metal1 to viali in cell picorv32.
+Moving label "_00542_" from metal1 to via1 in cell picorv32.
+Moving label "_00545_" from metal1 to via1 in cell picorv32.
+Moving label "_00550_" from metal1 to via1 in cell picorv32.
+Moving label "_00551_" from metal1 to via1 in cell picorv32.
+Moving label "_00572_" from metal1 to via1 in cell picorv32.
+Moving label "_00579_" from metal1 to via1 in cell picorv32.
+Moving label "_00593_" from metal1 to via1 in cell picorv32.
+Moving label "_00599_" from metal1 to via1 in cell picorv32.
+Moving label "_00600_" from metal1 to via1 in cell picorv32.
+Moving label "_00602_" from metal1 to via1 in cell picorv32.
+Moving label "_00607_" from metal1 to via1 in cell picorv32.
+Moving label "_00610_" from metal1 to via1 in cell picorv32.
+Moving label "_00613_" from metal1 to via1 in cell picorv32.
+Moving label "_00615_" from metal1 to via1 in cell picorv32.
+Moving label "_00619_" from metal1 to via1 in cell picorv32.
+Moving label "_00624_" from metal1 to via1 in cell picorv32.
+Moving label "_00625_" from metal1 to via1 in cell picorv32.
+Moving label "_00627_" from metal1 to via1 in cell picorv32.
+Moving label "_00639_" from metal1 to via1 in cell picorv32.
+Moving label "_00647_" from metal1 to via1 in cell picorv32.
+Moving label "_00649_" from metal1 to via1 in cell picorv32.
+Moving label "_00666_" from metal1 to via1 in cell picorv32.
+Moving label "_00673_" from metal1 to via1 in cell picorv32.
+Moving label "_00675_" from metal1 to via1 in cell picorv32.
+Moving label "_00676_" from metal1 to via1 in cell picorv32.
+Moving label "_00681_" from metal1 to via1 in cell picorv32.
+Moving label "_00685_" from metal1 to via1 in cell picorv32.
+Moving label "_00687_" from metal1 to via1 in cell picorv32.
+Moving label "_00697_" from metal1 to via1 in cell picorv32.
+Moving label "_00701_" from metal1 to via1 in cell picorv32.
+Moving label "_00704_" from metal1 to via1 in cell picorv32.
+Moving label "_00706_" from metal1 to via1 in cell picorv32.
+Moving label "_00713_" from metal1 to via1 in cell picorv32.
+Moving label "_00716_" from metal1 to via1 in cell picorv32.
+Moving label "_00719_" from metal1 to via1 in cell picorv32.
+Moving label "_00721_" from metal1 to via1 in cell picorv32.
+Moving label "_00723_" from metal1 to via1 in cell picorv32.
+Moving label "_00724_" from metal1 to via1 in cell picorv32.
+Moving label "_00726_" from metal1 to viali in cell picorv32.
+Moving label "_00729_" from metal1 to via1 in cell picorv32.
+Moving label "_00743_" from metal1 to via1 in cell picorv32.
+Moving label "_00750_" from metal1 to via1 in cell picorv32.
+Moving label "_00758_" from metal1 to via1 in cell picorv32.
+Moving label "_00761_" from metal1 to via1 in cell picorv32.
+Moving label "_00763_" from metal1 to via1 in cell picorv32.
+Moving label "_00764_" from metal1 to via1 in cell picorv32.
+Moving label "_00783_" from metal1 to via1 in cell picorv32.
+Moving label "_00788_" from metal1 to via1 in cell picorv32.
+Moving label "_00799_" from metal1 to via1 in cell picorv32.
+Moving label "_00807_" from metal1 to via1 in cell picorv32.
+Moving label "_00814_" from metal1 to via1 in cell picorv32.
+Moving label "_00824_" from metal1 to via1 in cell picorv32.
+Moving label "_00827_" from metal1 to via1 in cell picorv32.
+Moving label "_00839_" from metal1 to via1 in cell picorv32.
+Moving label "_00849_" from metal1 to via1 in cell picorv32.
+Moving label "_00862_" from metal1 to via1 in cell picorv32.
+Moving label "_00864_" from metal1 to via1 in cell picorv32.
+Moving label "_00867_" from metal1 to via1 in cell picorv32.
+Moving label "_00870_" from metal1 to via1 in cell picorv32.
+Moving label "_00874_" from metal1 to via1 in cell picorv32.
+Moving label "_00877_" from metal1 to via1 in cell picorv32.
+Moving label "_00890_" from metal1 to viali in cell picorv32.
+Moving label "_00892_" from metal1 to via1 in cell picorv32.
+Moving label "_00895_" from metal1 to via1 in cell picorv32.
+Moving label "_00898_" from metal1 to via1 in cell picorv32.
+Moving label "_00900_" from metal1 to via1 in cell picorv32.
+Moving label "_00925_" from metal1 to via1 in cell picorv32.
+Moving label "_00926_" from metal1 to via1 in cell picorv32.
+Moving label "_00932_" from metal1 to via1 in cell picorv32.
+Moving label "_00937_" from metal1 to via1 in cell picorv32.
+Moving label "_00971_" from metal1 to via1 in cell picorv32.
+Moving label "_00980_" from metal1 to via1 in cell picorv32.
+Moving label "_00989_" from metal1 to via1 in cell picorv32.
+Moving label "_00990_" from metal1 to via1 in cell picorv32.
+Moving label "_00992_" from metal1 to via1 in cell picorv32.
+Moving label "_00995_" from metal1 to via1 in cell picorv32.
+Moving label "_00997_" from metal1 to viali in cell picorv32.
+Moving label "_01007_" from metal1 to via1 in cell picorv32.
+Moving label "_01010_" from metal1 to via1 in cell picorv32.
+Moving label "_01014_" from metal1 to via1 in cell picorv32.
+Moving label "_01015_" from metal1 to via1 in cell picorv32.
+Moving label "_01020_" from metal1 to via1 in cell picorv32.
+Moving label "_01027_" from metal1 to via1 in cell picorv32.
+Moving label "_01029_" from metal1 to via1 in cell picorv32.
+Moving label "_01030_" from metal1 to via1 in cell picorv32.
+Moving label "_01047_" from metal1 to viali in cell picorv32.
+Moving label "_01050_" from metal1 to via1 in cell picorv32.
+Moving label "_01052_" from metal1 to via1 in cell picorv32.
+Moving label "_01056_" from metal1 to via1 in cell picorv32.
+Moving label "_01057_" from metal1 to via1 in cell picorv32.
+Moving label "_01058_" from metal1 to via1 in cell picorv32.
+Moving label "_01064_" from metal1 to via1 in cell picorv32.
+Moving label "_01067_" from metal1 to viali in cell picorv32.
+Moving label "_01070_" from metal1 to via1 in cell picorv32.
+Moving label "_01074_" from metal1 to via1 in cell picorv32.
+Moving label "_01078_" from metal1 to via1 in cell picorv32.
+Moving label "_01081_" from metal1 to via1 in cell picorv32.
+Moving label "_01088_" from metal1 to via1 in cell picorv32.
+Moving label "_01092_" from metal1 to via1 in cell picorv32.
+Moving label "_01093_" from metal1 to via1 in cell picorv32.
+Moving label "_01096_" from metal1 to via1 in cell picorv32.
+Moving label "_01099_" from metal1 to via1 in cell picorv32.
+Moving label "_01114_" from metal1 to via1 in cell picorv32.
+Moving label "_01116_" from metal1 to via1 in cell picorv32.
+Moving label "_01117_" from metal1 to viali in cell picorv32.
+Moving label "_01120_" from metal1 to via1 in cell picorv32.
+Moving label "_01130_" from metal1 to via1 in cell picorv32.
+Moving label "_01135_" from metal1 to via1 in cell picorv32.
+Moving label "_01136_" from metal1 to via1 in cell picorv32.
+Moving label "_01138_" from metal1 to via1 in cell picorv32.
+Moving label "_01143_" from metal1 to via1 in cell picorv32.
+Moving label "_01165_" from metal1 to via1 in cell picorv32.
+Moving label "_01177_" from metal1 to via1 in cell picorv32.
+Moving label "_01181_" from metal1 to via1 in cell picorv32.
+Moving label "_01184_" from metal1 to via1 in cell picorv32.
+Moving label "_01188_" from metal1 to via1 in cell picorv32.
+Moving label "_01236_" from metal1 to via1 in cell picorv32.
+Moving label "_01249_" from metal1 to via1 in cell picorv32.
+Moving label "_01258_" from metal1 to via1 in cell picorv32.
+Moving label "_01260_" from metal1 to via1 in cell picorv32.
+Moving label "_01273_" from metal1 to via1 in cell picorv32.
+Moving label "_01277_" from metal1 to via1 in cell picorv32.
+Moving label "_01286_" from metal1 to via1 in cell picorv32.
+Moving label "_01288_" from metal1 to via1 in cell picorv32.
+Moving label "_01289_" from metal1 to via1 in cell picorv32.
+Moving label "_01291_" from metal1 to via1 in cell picorv32.
+Moving label "_01293_" from metal1 to via1 in cell picorv32.
+Moving label "_01294_" from metal1 to via1 in cell picorv32.
+Moving label "_01307_" from metal1 to via1 in cell picorv32.
+Moving label "_01308_" from metal1 to via1 in cell picorv32.
+Moving label "_01310_" from metal1 to via1 in cell picorv32.
+Moving label "_01312_" from metal1 to via1 in cell picorv32.
+Moving label "_01316_" from metal1 to via1 in cell picorv32.
+Moving label "_01317_" from metal1 to via1 in cell picorv32.
+Moving label "_01318_" from metal1 to via1 in cell picorv32.
+Moving label "_01321_" from metal1 to via1 in cell picorv32.
+Moving label "_01330_" from metal1 to via1 in cell picorv32.
+Moving label "_01336_" from metal2 to via1 in cell picorv32.
+Moving label "_01346_" from metal1 to via1 in cell picorv32.
+Moving label "_01357_" from metal1 to via1 in cell picorv32.
+Moving label "_01359_" from metal1 to via1 in cell picorv32.
+Moving label "_01369_" from metal1 to via1 in cell picorv32.
+Moving label "_01414_" from metal1 to viali in cell picorv32.
+Moving label "_01415_" from metal1 to via1 in cell picorv32.
+Moving label "_01418_" from metal1 to via1 in cell picorv32.
+Moving label "_01423_" from metal1 to via1 in cell picorv32.
+Moving label "_01433_" from metal1 to via1 in cell picorv32.
+Moving label "_01436_" from metal1 to via1 in cell picorv32.
+Moving label "_01439_" from metal1 to via1 in cell picorv32.
+Moving label "_01441_" from metal1 to via1 in cell picorv32.
+Moving label "_01446_" from metal1 to via1 in cell picorv32.
+Moving label "_01451_" from metal1 to via1 in cell picorv32.
+Moving label "_01455_" from metal2 to via2 in cell picorv32.
+Moving label "_01474_" from metal1 to via1 in cell picorv32.
+Moving label "_01488_" from metal1 to via1 in cell picorv32.
+Moving label "_01507_" from metal1 to via1 in cell picorv32.
+Moving label "_01520_" from metal1 to via1 in cell picorv32.
+Moving label "_01528_" from metal1 to via1 in cell picorv32.
+Moving label "_01553_" from metal1 to via1 in cell picorv32.
+Moving label "_01555_" from metal1 to via1 in cell picorv32.
+Moving label "_01564_" from metal1 to via1 in cell picorv32.
+Moving label "_01572_" from metal1 to via1 in cell picorv32.
+Moving label "_01574_" from metal1 to via1 in cell picorv32.
+Moving label "_01577_" from metal1 to via1 in cell picorv32.
+Moving label "_01584_" from metal1 to via1 in cell picorv32.
+Moving label "_01591_" from metal1 to via1 in cell picorv32.
+Moving label "_01601_" from metal1 to via1 in cell picorv32.
+Moving label "_01603_" from metal1 to via1 in cell picorv32.
+Moving label "_01606_" from metal1 to via1 in cell picorv32.
+Moving label "_01610_" from metal1 to via1 in cell picorv32.
+Moving label "_01613_" from metal1 to via1 in cell picorv32.
+Moving label "_01620_" from metal1 to via1 in cell picorv32.
+Moving label "_01629_" from metal1 to via1 in cell picorv32.
+Moving label "_01636_" from metal1 to via1 in cell picorv32.
+Moving label "_01638_" from metal1 to via1 in cell picorv32.
+Moving label "_01648_" from metal1 to via1 in cell picorv32.
+Moving label "_01650_" from metal1 to via1 in cell picorv32.
+Moving label "_01653_" from metal1 to via1 in cell picorv32.
+Moving label "_01658_" from metal1 to via1 in cell picorv32.
+Moving label "_01666_" from metal1 to viali in cell picorv32.
+Moving label "_01674_" from metal1 to via1 in cell picorv32.
+Moving label "_01675_" from metal1 to via1 in cell picorv32.
+Moving label "_01684_" from metal1 to via1 in cell picorv32.
+Moving label "_01691_" from metal1 to via1 in cell picorv32.
+Moving label "_01696_" from metal1 to via1 in cell picorv32.
+Moving label "_01700_" from metal1 to via1 in cell picorv32.
+Moving label "_01703_" from metal1 to via1 in cell picorv32.
+Moving label "_01706_" from metal1 to via1 in cell picorv32.
+Moving label "_01708_" from metal1 to via1 in cell picorv32.
+Moving label "_01710_" from metal1 to via1 in cell picorv32.
+Moving label "_01719_" from metal1 to via1 in cell picorv32.
+Moving label "_01722_" from metal1 to via1 in cell picorv32.
+Moving label "_01723_" from metal1 to via1 in cell picorv32.
+Moving label "_01735_" from metal1 to via1 in cell picorv32.
+Moving label "_01736_" from metal1 to via1 in cell picorv32.
+Moving label "_01741_" from metal1 to via1 in cell picorv32.
+Moving label "_01745_" from metal1 to via1 in cell picorv32.
+Moving label "_01746_" from metal1 to via1 in cell picorv32.
+Moving label "_01747_" from metal1 to via1 in cell picorv32.
+Moving label "_01749_" from metal1 to via1 in cell picorv32.
+Moving label "_01751_" from metal1 to via1 in cell picorv32.
+Moving label "_01756_" from metal1 to via1 in cell picorv32.
+Moving label "_01760_" from metal1 to via1 in cell picorv32.
+Moving label "_01771_" from metal1 to via1 in cell picorv32.
+Moving label "_01775_" from metal1 to via1 in cell picorv32.
+Moving label "_01785_" from metal1 to viali in cell picorv32.
+Moving label "_01786_" from metal1 to viali in cell picorv32.
+Moving label "_01790_" from metal2 to via2 in cell picorv32.
+Moving label "_01796_" from metal2 to via2 in cell picorv32.
+Moving label "_01801_" from metal1 to viali in cell picorv32.
+Moving label "_01808_" from metal2 to via2 in cell picorv32.
+Moving label "_01836_" from metal1 to viali in cell picorv32.
+Moving label "_01861_" from metal1 to viali in cell picorv32.
+Moving label "_01869_" from metal1 to viali in cell picorv32.
+Moving label "_01871_" from metal2 to via2 in cell picorv32.
+Moving label "_01912_" from metal2 to via2 in cell picorv32.
+Moving label "_01923_" from metal3 to via3 in cell picorv32.
+Moving label "_01992_" from metal1 to viali in cell picorv32.
+Moving label "_02019_" from metal1 to via1 in cell picorv32.
+Moving label "_02034_" from metal1 to via1 in cell picorv32.
+Moving label "_02053_" from metal2 to via1 in cell picorv32.
+Moving label "_02062_" from metal1 to viali in cell picorv32.
+Moving label "_02070_" from metal1 to via1 in cell picorv32.
+Moving label "_02126_" from metal2 to via2 in cell picorv32.
+Moving label "_02150_" from metal2 to via2 in cell picorv32.
+Moving label "_02180_" from metal2 to via2 in cell picorv32.
+Moving label "_02199_" from metal2 to via2 in cell picorv32.
+Moving label "_02200_" from metal2 to via2 in cell picorv32.
+Moving label "_02211_" from metal1 to via1 in cell picorv32.
+Moving label "_02223_" from metal2 to via2 in cell picorv32.
+Moving label "_02241_" from metal1 to via1 in cell picorv32.
+Moving label "_02246_" from metal2 to via2 in cell picorv32.
+Moving label "_02288_" from metal2 to via2 in cell picorv32.
+Moving label "_02392_" from metal2 to via2 in cell picorv32.
+Moving label "_02494_" from metal1 to via1 in cell picorv32.
+Moving label "_02522_" from metal1 to via1 in cell picorv32.
+Moving label "_02529_" from metal1 to via1 in cell picorv32.
+Moving label "_02537_" from metal2 to via2 in cell picorv32.
+Moving label "_02592_" from metal2 to via2 in cell picorv32.
+Moving label "_02595_" from metal2 to via2 in cell picorv32.
+Moving label "_02619_" from metal2 to via2 in cell picorv32.
+Moving label "_02633_" from metal1 to viali in cell picorv32.
+Moving label "_02649_" from metal1 to via1 in cell picorv32.
+Moving label "_02671_" from metal2 to via2 in cell picorv32.
+Moving label "_02678_" from metal2 to via2 in cell picorv32.
+Moving label "_02755_" from metal2 to via2 in cell picorv32.
+Moving label "_02758_" from metal2 to via2 in cell picorv32.
+Moving label "_02787_" from metal2 to via2 in cell picorv32.
+Moving label "_02796_" from metal2 to via2 in cell picorv32.
+Moving label "_02799_" from metal2 to via2 in cell picorv32.
+Moving label "_02812_" from metal2 to via2 in cell picorv32.
+Moving label "_02832_" from metal2 to via2 in cell picorv32.
+Moving label "_02835_" from metal2 to via2 in cell picorv32.
+Moving label "_02837_" from metal2 to via2 in cell picorv32.
+Moving label "_02871_" from metal2 to via2 in cell picorv32.
+Moving label "_02922_" from metal2 to via2 in cell picorv32.
+Moving label "_02934_" from metal1 to via1 in cell picorv32.
+Moving label "_02948_" from metal2 to via2 in cell picorv32.
+Moving label "_02962_" from metal2 to via2 in cell picorv32.
+Moving label "_02967_" from metal1 to via1 in cell picorv32.
+Moving label "_02974_" from metal1 to via1 in cell picorv32.
+Moving label "_02982_" from metal2 to via2 in cell picorv32.
+Moving label "_02989_" from metal1 to via1 in cell picorv32.
+Moving label "_03051_" from metal1 to via1 in cell picorv32.
+Moving label "_03055_" from metal1 to via1 in cell picorv32.
+Moving label "_03058_" from metal1 to via1 in cell picorv32.
+Moving label "_03066_" from metal2 to via2 in cell picorv32.
+Moving label "_03075_" from metal2 to via2 in cell picorv32.
+Moving label "_03100_" from metal2 to via2 in cell picorv32.
+Moving label "_03108_" from metal3 to via3 in cell picorv32.
+Moving label "_03116_" from metal3 to via3 in cell picorv32.
+Moving label "_03124_" from metal2 to via1 in cell picorv32.
+Moving label "_03128_" from metal1 to via1 in cell picorv32.
+Moving label "_03161_" from metal2 to via2 in cell picorv32.
+Moving label "_03236_" from metal1 to via1 in cell picorv32.
+Moving label "_03237_" from metal2 to via2 in cell picorv32.
+Moving label "_03240_" from metal1 to via1 in cell picorv32.
+Moving label "_03244_" from metal2 to via2 in cell picorv32.
+Moving label "_03286_" from metal3 to via3 in cell picorv32.
+Moving label "_03295_" from metal2 to via2 in cell picorv32.
+Moving label "_03313_" from metal1 to via1 in cell picorv32.
+Moving label "_03321_" from metal2 to via2 in cell picorv32.
+Moving label "_03326_" from metal2 to via2 in cell picorv32.
+Moving label "_03327_" from metal1 to via1 in cell picorv32.
+Moving label "_03329_" from metal1 to viali in cell picorv32.
+Moving label "_03330_" from metal2 to via2 in cell picorv32.
+Moving label "_03375_" from metal2 to via2 in cell picorv32.
+Moving label "_03380_" from metal1 to via1 in cell picorv32.
+Moving label "_03408_" from metal2 to via2 in cell picorv32.
+Moving label "_03412_" from metal3 to via3 in cell picorv32.
+Moving label "_03413_" from metal3 to via3 in cell picorv32.
+Moving label "_03435_" from metal3 to via3 in cell picorv32.
+Moving label "_03445_" from metal2 to via2 in cell picorv32.
+Moving label "_03448_" from metal2 to via2 in cell picorv32.
+Moving label "_03450_" from metal2 to via2 in cell picorv32.
+Moving label "_03551_" from metal1 to via1 in cell picorv32.
+Moving label "_03688_" from metal1 to via1 in cell picorv32.
+Moving label "_03725_" from metal2 to via2 in cell picorv32.
+Moving label "_03775_" from metal1 to via1 in cell picorv32.
+Moving label "_03913_" from metal1 to via1 in cell picorv32.
+Moving label "_03940_" from metal1 to via1 in cell picorv32.
+Moving label "_03945_" from metal2 to via2 in cell picorv32.
+Moving label "_03946_" from metal2 to via2 in cell picorv32.
+Moving label "_03958_" from metal3 to via3 in cell picorv32.
+Moving label "_03959_" from metal2 to via2 in cell picorv32.
+Moving label "_03977_" from metal2 to via1 in cell picorv32.
+Moving label "_03981_" from metal3 to via3 in cell picorv32.
+Moving label "_03984_" from metal1 to via1 in cell picorv32.
+Moving label "_03987_" from metal2 to via1 in cell picorv32.
+Moving label "_04004_" from metal1 to via1 in cell picorv32.
+Moving label "_04009_" from metal2 to via2 in cell picorv32.
+Moving label "_04013_" from metal1 to via1 in cell picorv32.
+Moving label "_04021_" from metal2 to via2 in cell picorv32.
+Moving label "_04027_" from metal2 to via2 in cell picorv32.
+Moving label "_04038_" from metal2 to via2 in cell picorv32.
+Moving label "_04039_" from metal1 to via1 in cell picorv32.
+Moving label "_04060_" from metal2 to via2 in cell picorv32.
+Moving label "_04081_" from metal2 to via2 in cell picorv32.
+Moving label "_04096_" from metal2 to via2 in cell picorv32.
+Moving label "_04124_" from metal2 to via2 in cell picorv32.
+Moving label "_04200_" from metal2 to via1 in cell picorv32.
+Moving label "_04206_" from metal2 to via1 in cell picorv32.
+Moving label "_04263_" from metal1 to viali in cell picorv32.
+Moving label "_04296_" from metal1 to via1 in cell picorv32.
+Moving label "_04297_" from metal1 to via1 in cell picorv32.
+Moving label "_04325_" from metal1 to via1 in cell picorv32.
+Moving label "_04347_" from metal1 to viali in cell picorv32.
+Moving label "_04424_" from metal1 to via1 in cell picorv32.
+Moving label "_04431_" from metal1 to viali in cell picorv32.
+Moving label "_04432_" from metal1 to viali in cell picorv32.
+Moving label "_04476_" from metal2 to via2 in cell picorv32.
+Moving label "_04479_" from metal1 to viali in cell picorv32.
+Moving label "_04483_" from metal1 to viali in cell picorv32.
+Moving label "_04530_" from metal1 to viali in cell picorv32.
+Moving label "_04580_" from metal1 to via1 in cell picorv32.
+Moving label "_04603_" from metal1 to via1 in cell picorv32.
+Moving label "_04648_" from metal2 to via1 in cell picorv32.
+Moving label "_04694_" from metal1 to viali in cell picorv32.
+Moving label "_04700_" from metal1 to viali in cell picorv32.
+Moving label "_04702_" from metal1 to via1 in cell picorv32.
+Moving label "_04761_" from metal1 to viali in cell picorv32.
+Moving label "_04779_" from metal1 to viali in cell picorv32.
+Moving label "_04780_" from metal1 to viali in cell picorv32.
+Moving label "_04908_" from metal2 to via2 in cell picorv32.
+Moving label "_04984_" from metal2 to via1 in cell picorv32.
+Moving label "_05003_" from metal1 to viali in cell picorv32.
+Moving label "_05034_" from metal2 to via1 in cell picorv32.
+Moving label "_05111_" from metal1 to via1 in cell picorv32.
+Moving label "_05168_" from metal1 to viali in cell picorv32.
+Moving label "_05224_" from metal3 to via3 in cell picorv32.
+Moving label "_05230_" from metal2 to via2 in cell picorv32.
+Moving label "_05236_" from metal2 to via2 in cell picorv32.
+Moving label "_05238_" from metal2 to via2 in cell picorv32.
+Moving label "_05240_" from metal2 to via2 in cell picorv32.
+Moving label "_05250_" from metal2 to via2 in cell picorv32.
+Moving label "_05254_" from metal2 to via2 in cell picorv32.
+Moving label "_05256_" from metal2 to via2 in cell picorv32.
+Moving label "_05258_" from metal2 to via2 in cell picorv32.
+Moving label "_05262_" from metal3 to via3 in cell picorv32.
+Moving label "_05278_" from metal3 to via3 in cell picorv32.
+Moving label "_05280_" from metal2 to via2 in cell picorv32.
+Moving label "_05333_" from metal1 to via1 in cell picorv32.
+Moving label "_05363_" from metal1 to via1 in cell picorv32.
+Moving label "_05372_" from metal1 to via1 in cell picorv32.
+Moving label "_05377_" from metal1 to via1 in cell picorv32.
+Moving label "_05388_" from metal1 to via1 in cell picorv32.
+Moving label "_05401_" from metal1 to via1 in cell picorv32.
+Moving label "_05405_" from metal2 to via2 in cell picorv32.
+Moving label "_05419_" from metal1 to via1 in cell picorv32.
+Moving label "_05432_" from metal1 to via1 in cell picorv32.
+Moving label "_05433_" from metal1 to via1 in cell picorv32.
+Moving label "_05452_" from metal2 to via2 in cell picorv32.
+Moving label "_05456_" from metal1 to via1 in cell picorv32.
+Moving label "_05464_" from metal2 to via2 in cell picorv32.
+Moving label "_05478_" from metal2 to via2 in cell picorv32.
+Moving label "_05490_" from metal3 to via3 in cell picorv32.
+Moving label "_05498_" from metal2 to via2 in cell picorv32.
+Moving label "_05512_" from metal1 to via1 in cell picorv32.
+Moving label "_05517_" from metal1 to via1 in cell picorv32.
+Moving label "_05520_" from metal3 to via3 in cell picorv32.
+Moving label "_05525_" from metal1 to via1 in cell picorv32.
+Moving label "_05540_" from metal1 to via1 in cell picorv32.
+Moving label "_05556_" from metal1 to via1 in cell picorv32.
+Moving label "_05568_" from metal1 to via1 in cell picorv32.
+Moving label "_05580_" from metal1 to via1 in cell picorv32.
+Moving label "_05615_" from metal1 to via1 in cell picorv32.
+Moving label "_05656_" from metal1 to via1 in cell picorv32.
+Moving label "_05659_" from metal1 to via1 in cell picorv32.
+Moving label "_05712_" from metal3 to via3 in cell picorv32.
+Moving label "_05740_" from metal1 to via1 in cell picorv32.
+Moving label "_05747_" from metal2 to via2 in cell picorv32.
+Moving label "_05770_" from metal1 to via1 in cell picorv32.
+Moving label "_05876_" from metal1 to viali in cell picorv32.
+Moving label "_05905_" from metal1 to viali in cell picorv32.
+Moving label "_05930_" from metal2 to via2 in cell picorv32.
+Moving label "_05931_" from metal2 to via2 in cell picorv32.
+Moving label "_05944_" from metal2 to via2 in cell picorv32.
+Moving label "_05947_" from metal2 to via2 in cell picorv32.
+Moving label "_05948_" from metal2 to via2 in cell picorv32.
+Moving label "_05949_" from metal2 to via2 in cell picorv32.
+Moving label "_05951_" from metal2 to via2 in cell picorv32.
+Moving label "_05954_" from metal2 to via2 in cell picorv32.
+Moving label "_05958_" from metal2 to via2 in cell picorv32.
+Moving label "_05961_" from metal2 to via1 in cell picorv32.
+Moving label "_05968_" from metal3 to via3 in cell picorv32.
+Moving label "_05986_" from metal2 to via2 in cell picorv32.
+Moving label "_06015_" from metal2 to via2 in cell picorv32.
+Moving label "_06030_" from metal1 to via1 in cell picorv32.
+Moving label "alu_out\[11\]" from metal1 to via1 in cell picorv32.
+Moving label "alu_out\[12\]" from metal1 to via1 in cell picorv32.
+Moving label "alu_out\[16\]" from metal1 to via1 in cell picorv32.
+Moving label "alu_out\[17\]" from metal1 to viali in cell picorv32.
+Moving label "alu_out\[18\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out\[19\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out\[1\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out\[26\]" from metal1 to viali in cell picorv32.
+Moving label "alu_out_q\[11\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[21\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[22\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[23\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[24\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[28\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[30\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[5\]" from metal2 to via2 in cell picorv32.
+Moving label "alu_out_q\[6\]" from metal2 to via2 in cell picorv32.
+Moving label "clknet_0_clk" from metal2 to via2 in cell picorv32.
+Moving label "clknet_4_12_0_clk" from metal2 to via2 in cell picorv32.
+Moving label "clknet_leaf_113_clk" from metal2 to via2 in cell picorv32.
+Moving label "clknet_leaf_147_clk" from metal2 to via1 in cell picorv32.
+Moving label "count_cycle\[27\]" from metal1 to viali in cell picorv32.
+Moving label "count_cycle\[28\]" from metal1 to via1 in cell picorv32.
+Moving label "count_cycle\[2\]" from metal1 to via1 in cell picorv32.
+Moving label "count_cycle\[3\]" from metal1 to via1 in cell picorv32.
+Moving label "count_instr\[17\]" from metal1 to viali in cell picorv32.
+Moving label "count_instr\[37\]" from metal2 to via2 in cell picorv32.
+Moving label "cpuregs\[10\]\[10\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[10\]\[20\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[10\]\[25\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[10\]\[2\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[10\]\[6\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[13\]\[4\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[0\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[12\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[15\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[16\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[20\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[22\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[29\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[2\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[6\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[14\]\[8\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[15\]\[9\]" from metal2 to via2 in cell picorv32.
+Moving label "cpuregs\[18\]\[22\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[18\]\[5\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[18\]\[6\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[18\]\[8\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[18\]\[9\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[19\]\[14\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[20\]\[26\]" from metal2 to via2 in cell picorv32.
+Moving label "cpuregs\[21\]\[10\]" from metal1 to viali in cell picorv32.
+Moving label "cpuregs\[22\]\[13\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[22\]\[15\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[22\]\[17\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[22\]\[24\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[22\]\[9\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[23\]\[17\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[23\]\[30\]" from metal2 to via2 in cell picorv32.
+Moving label "cpuregs\[25\]\[10\]" from metal2 to via2 in cell picorv32.
+Moving label "cpuregs\[26\]\[10\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[26\]\[20\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[26\]\[5\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[26\]\[6\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[27\]\[28\]" from metal2 to via2 in cell picorv32.
+Moving label "cpuregs\[27\]\[6\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[28\]\[11\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[2\]\[23\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[2\]\[2\]" from metal2 to via1 in cell picorv32.
+Moving label "cpuregs\[2\]\[31\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[2\]\[7\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[30\]\[16\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[30\]\[24\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[30\]\[25\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[30\]\[2\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[30\]\[4\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[30\]\[7\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[34\]\[17\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[34\]\[25\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[34\]\[28\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[34\]\[7\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[6\]\[0\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[6\]\[29\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[6\]\[2\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[6\]\[4\]" from metal1 to via1 in cell picorv32.
+Moving label "cpuregs\[6\]\[6\]" from metal1 to via1 in cell picorv32.
+Moving label "decoded_imm\[12\]" from metal2 to via2 in cell picorv32.
+Moving label "decoded_imm\[15\]" from metal2 to via1 in cell picorv32.
+Moving label "decoded_imm\[26\]" from metal2 to via2 in cell picorv32.
+Moving label "decoded_imm_j\[12\]" from metal2 to via2 in cell picorv32.
+Moving label "decoded_imm_j\[13\]" from metal1 to viali in cell picorv32.
+Moving label "decoder_pseudo_trigger" from metal1 to via1 in cell picorv32.
+Moving label "instr_jalr" from metal1 to viali in cell picorv32.
+Moving label "instr_waitirq" from metal1 to via1 in cell picorv32.
+Moving label "instr_xori" from metal2 to via2 in cell picorv32.
+Moving label "irq_pending\[29\]" from metal2 to via2 in cell picorv32.
+Moving label "latched_rd\[3\]" from metal2 to via2 in cell picorv32.
+Moving label "mem_rdata_q\[15\]" from metal1 to via1 in cell picorv32.
+Moving label "mem_rdata_q\[20\]" from metal1 to via1 in cell picorv32.
+Moving label "mem_rdata_q\[23\]" from metal2 to via2 in cell picorv32.
+Moving label "mem_rdata_q\[25\]" from metal1 to via1 in cell picorv32.
+Moving label "net110" from metal2 to via2 in cell picorv32.
+Moving label "net12" from metal2 to via2 in cell picorv32.
+Moving label "net19" from metal2 to via2 in cell picorv32.
+Moving label "net2" from metal3 to via3 in cell picorv32.
+Moving label "net43" from metal2 to via2 in cell picorv32.
+Moving label "net50" from metal2 to via2 in cell picorv32.
+Moving label "net51" from metal2 to via2 in cell picorv32.
+Moving label "net6" from metal2 to via2 in cell picorv32.
+Moving label "net9" from metal2 to via2 in cell picorv32.
+Moving label "net99" from metal2 to via2 in cell picorv32.
+Moving label "pcpi_rs1\[5\]" from metal2 to via2 in cell picorv32.
+Moving label "reg_next_pc\[14\]" from metal3 to via3 in cell picorv32.
+Moving label "reg_next_pc\[24\]" from metal3 to via3 in cell picorv32.
+Moving label "reg_pc\[2\]" from metal1 to via1 in cell picorv32.
+Moving label "reg_pc\[3\]" from metal2 to via2 in cell picorv32.
+Processing picorv32
+Extracting sky130_fd_sc_hd__diode_2 into sky130_fd_sc_hd__diode_2.ext:
+Extracting sky130_ef_sc_hd__decap_12 into sky130_ef_sc_hd__decap_12.ext:
+Extracting sky130_fd_sc_hd__decap_4 into sky130_fd_sc_hd__decap_4.ext:
+Extracting sky130_fd_sc_hd__decap_3 into sky130_fd_sc_hd__decap_3.ext:
+Extracting sky130_fd_sc_hd__buf_2 into sky130_fd_sc_hd__buf_2.ext:
+Extracting sky130_fd_sc_hd__buf_1 into sky130_fd_sc_hd__buf_1.ext:
+Extracting sky130_fd_sc_hd__fill_1 into sky130_fd_sc_hd__fill_1.ext:
+Extracting sky130_fd_sc_hd__decap_8 into sky130_fd_sc_hd__decap_8.ext:
+Extracting sky130_fd_sc_hd__tapvpwrvgnd_1 into sky130_fd_sc_hd__tapvpwrvgnd_1.ext:
+Extracting sky130_fd_sc_hd__clkbuf_4 into sky130_fd_sc_hd__clkbuf_4.ext:
+Extracting sky130_fd_sc_hd__decap_6 into sky130_fd_sc_hd__decap_6.ext:
+Extracting sky130_fd_sc_hd__fill_2 into sky130_fd_sc_hd__fill_2.ext:
+Extracting sky130_fd_sc_hd__clkbuf_2 into sky130_fd_sc_hd__clkbuf_2.ext:
+Extracting sky130_fd_sc_hd__dlymetal6s2s_1 into sky130_fd_sc_hd__dlymetal6s2s_1.ext:
+Extracting sky130_fd_sc_hd__and3_1 into sky130_fd_sc_hd__and3_1.ext:
+Extracting sky130_fd_sc_hd__o21ai_1 into sky130_fd_sc_hd__o21ai_1.ext:
+Extracting sky130_fd_sc_hd__a21oi_1 into sky130_fd_sc_hd__a21oi_1.ext:
+Extracting sky130_fd_sc_hd__dfxtp_1 into sky130_fd_sc_hd__dfxtp_1.ext:
+Extracting sky130_fd_sc_hd__and3b_1 into sky130_fd_sc_hd__and3b_1.ext:
+Extracting sky130_fd_sc_hd__and2_1 into sky130_fd_sc_hd__and2_1.ext:
+Extracting sky130_fd_sc_hd__clkbuf_1 into sky130_fd_sc_hd__clkbuf_1.ext:
+Extracting sky130_fd_sc_hd__nor2_1 into sky130_fd_sc_hd__nor2_1.ext:
+Extracting sky130_fd_sc_hd__a31o_1 into sky130_fd_sc_hd__a31o_1.ext:
+Extracting sky130_fd_sc_hd__and4_1 into sky130_fd_sc_hd__and4_1.ext:
+Extracting sky130_fd_sc_hd__or2_1 into sky130_fd_sc_hd__or2_1.ext:
+Extracting sky130_fd_sc_hd__o21a_1 into sky130_fd_sc_hd__o21a_1.ext:
+Extracting sky130_fd_sc_hd__mux2_1 into sky130_fd_sc_hd__mux2_1.ext:
+Extracting sky130_fd_sc_hd__a22o_1 into sky130_fd_sc_hd__a22o_1.ext:
+Extracting sky130_fd_sc_hd__a21o_1 into sky130_fd_sc_hd__a21o_1.ext:
+Extracting sky130_fd_sc_hd__mux4_1 into sky130_fd_sc_hd__mux4_1.ext:
+Extracting sky130_fd_sc_hd__inv_8 into sky130_fd_sc_hd__inv_8.ext:
+Extracting sky130_fd_sc_hd__clkbuf_8 into sky130_fd_sc_hd__clkbuf_8.ext:
+Extracting sky130_fd_sc_hd__inv_12 into sky130_fd_sc_hd__inv_12.ext:
+Extracting sky130_fd_sc_hd__clkinv_16 into sky130_fd_sc_hd__clkinv_16.ext:
+Extracting sky130_fd_sc_hd__clkinv_8 into sky130_fd_sc_hd__clkinv_8.ext:
+Extracting sky130_fd_sc_hd__a221o_1 into sky130_fd_sc_hd__a221o_1.ext:
+Extracting sky130_fd_sc_hd__nor3_4 into sky130_fd_sc_hd__nor3_4.ext:
+Extracting sky130_fd_sc_hd__inv_2 into sky130_fd_sc_hd__inv_2.ext:
+Extracting sky130_fd_sc_hd__a221oi_1 into sky130_fd_sc_hd__a221oi_1.ext:
+Extracting sky130_fd_sc_hd__a211o_1 into sky130_fd_sc_hd__a211o_1.ext:
+Extracting sky130_fd_sc_hd__nand2_1 into sky130_fd_sc_hd__nand2_1.ext:
+Extracting sky130_fd_sc_hd__and4_2 into sky130_fd_sc_hd__and4_2.ext:
+Extracting sky130_fd_sc_hd__a211oi_1 into sky130_fd_sc_hd__a211oi_1.ext:
+Extracting sky130_fd_sc_hd__buf_6 into sky130_fd_sc_hd__buf_6.ext:
+Extracting sky130_fd_sc_hd__clkinvlp_4 into sky130_fd_sc_hd__clkinvlp_4.ext:
+Extracting sky130_fd_sc_hd__bufinv_16 into sky130_fd_sc_hd__bufinv_16.ext:
+Extracting sky130_fd_sc_hd__inv_6 into sky130_fd_sc_hd__inv_6.ext:
+Extracting sky130_fd_sc_hd__buf_12 into sky130_fd_sc_hd__buf_12.ext:
+Extracting sky130_fd_sc_hd__nor3_1 into sky130_fd_sc_hd__nor3_1.ext:
+Extracting sky130_fd_sc_hd__o2bb2a_1 into sky130_fd_sc_hd__o2bb2a_1.ext:
+Extracting sky130_fd_sc_hd__o21ai_2 into sky130_fd_sc_hd__o21ai_2.ext:
+Extracting sky130_fd_sc_hd__or3_2 into sky130_fd_sc_hd__or3_2.ext:
+Extracting sky130_fd_sc_hd__nor4_2 into sky130_fd_sc_hd__nor4_2.ext:
+Extracting sky130_fd_sc_hd__mux2_2 into sky130_fd_sc_hd__mux2_2.ext:
+Extracting sky130_fd_sc_hd__o211a_1 into sky130_fd_sc_hd__o211a_1.ext:
+Extracting sky130_fd_sc_hd__inv_16 into sky130_fd_sc_hd__inv_16.ext:
+Extracting sky130_fd_sc_hd__a211o_2 into sky130_fd_sc_hd__a211o_2.ext:
+Extracting sky130_fd_sc_hd__o21ai_4 into sky130_fd_sc_hd__o21ai_4.ext:
+Extracting sky130_fd_sc_hd__o211a_2 into sky130_fd_sc_hd__o211a_2.ext:
+Extracting sky130_fd_sc_hd__dfxtp_2 into sky130_fd_sc_hd__dfxtp_2.ext:
+Extracting sky130_fd_sc_hd__xnor2_1 into sky130_fd_sc_hd__xnor2_1.ext:
+Extracting sky130_fd_sc_hd__or3_1 into sky130_fd_sc_hd__or3_1.ext:
+Extracting sky130_fd_sc_hd__a21o_2 into sky130_fd_sc_hd__a21o_2.ext:
+Extracting sky130_fd_sc_hd__o22a_1 into sky130_fd_sc_hd__o22a_1.ext:
+Extracting sky130_fd_sc_hd__o221a_1 into sky130_fd_sc_hd__o221a_1.ext:
+Extracting sky130_fd_sc_hd__xor2_1 into sky130_fd_sc_hd__xor2_1.ext:
+Extracting sky130_fd_sc_hd__nand2_8 into sky130_fd_sc_hd__nand2_8.ext:
+Extracting sky130_fd_sc_hd__o31ai_1 into sky130_fd_sc_hd__o31ai_1.ext:
+Extracting sky130_fd_sc_hd__or4_1 into sky130_fd_sc_hd__or4_1.ext:
+Extracting sky130_fd_sc_hd__and2b_1 into sky130_fd_sc_hd__and2b_1.ext:
+Extracting sky130_fd_sc_hd__a2bb2o_1 into sky130_fd_sc_hd__a2bb2o_1.ext:
+Extracting sky130_fd_sc_hd__or2_2 into sky130_fd_sc_hd__or2_2.ext:
+Extracting sky130_fd_sc_hd__clkinv_4 into sky130_fd_sc_hd__clkinv_4.ext:
+Extracting sky130_fd_sc_hd__or4b_1 into sky130_fd_sc_hd__or4b_1.ext:
+Extracting sky130_fd_sc_hd__a2111o_1 into sky130_fd_sc_hd__a2111o_1.ext:
+Extracting sky130_fd_sc_hd__or2_4 into sky130_fd_sc_hd__or2_4.ext:
+Extracting sky130_fd_sc_hd__o22ai_2 into sky130_fd_sc_hd__o22ai_2.ext:
+Extracting sky130_fd_sc_hd__o311a_1 into sky130_fd_sc_hd__o311a_1.ext:
+Extracting sky130_fd_sc_hd__o211ai_4 into sky130_fd_sc_hd__o211ai_4.ext:
+Extracting sky130_fd_sc_hd__nand3b_1 into sky130_fd_sc_hd__nand3b_1.ext:
+Extracting sky130_fd_sc_hd__o22a_2 into sky130_fd_sc_hd__o22a_2.ext:
+Extracting sky130_fd_sc_hd__dfxtp_4 into sky130_fd_sc_hd__dfxtp_4.ext:
+Extracting sky130_fd_sc_hd__clkinv_2 into sky130_fd_sc_hd__clkinv_2.ext:
+Extracting sky130_fd_sc_hd__or3_4 into sky130_fd_sc_hd__or3_4.ext:
+Extracting sky130_fd_sc_hd__or3b_4 into sky130_fd_sc_hd__or3b_4.ext:
+Extracting sky130_fd_sc_hd__nand3_1 into sky130_fd_sc_hd__nand3_1.ext:
+Extracting sky130_fd_sc_hd__nor2_8 into sky130_fd_sc_hd__nor2_8.ext:
+Extracting sky130_fd_sc_hd__a21o_4 into sky130_fd_sc_hd__a21o_4.ext:
+Extracting sky130_fd_sc_hd__a32o_1 into sky130_fd_sc_hd__a32o_1.ext:
+Extracting sky130_fd_sc_hd__nor4_1 into sky130_fd_sc_hd__nor4_1.ext:
+Extracting sky130_fd_sc_hd__a32o_2 into sky130_fd_sc_hd__a32o_2.ext:
+Extracting sky130_fd_sc_hd__nand3b_2 into sky130_fd_sc_hd__nand3b_2.ext:
+Extracting sky130_fd_sc_hd__or4b_4 into sky130_fd_sc_hd__or4b_4.ext:
+Extracting sky130_fd_sc_hd__a31o_2 into sky130_fd_sc_hd__a31o_2.ext:
+Extracting sky130_fd_sc_hd__a22o_2 into sky130_fd_sc_hd__a22o_2.ext:
+Extracting sky130_fd_sc_hd__or3b_1 into sky130_fd_sc_hd__or3b_1.ext:
+Extracting sky130_fd_sc_hd__o32a_1 into sky130_fd_sc_hd__o32a_1.ext:
+Extracting sky130_fd_sc_hd__or4_4 into sky130_fd_sc_hd__or4_4.ext:
+Extracting sky130_fd_sc_hd__o21ba_1 into sky130_fd_sc_hd__o21ba_1.ext:
+Extracting sky130_fd_sc_hd__o22a_4 into sky130_fd_sc_hd__o22a_4.ext:
+Extracting sky130_fd_sc_hd__a221o_4 into sky130_fd_sc_hd__a221o_4.ext:
+Extracting sky130_fd_sc_hd__nor2_2 into sky130_fd_sc_hd__nor2_2.ext:
+Extracting sky130_fd_sc_hd__o21bai_1 into sky130_fd_sc_hd__o21bai_1.ext:
+Extracting sky130_fd_sc_hd__o21a_4 into sky130_fd_sc_hd__o21a_4.ext:
+Extracting sky130_fd_sc_hd__a21oi_4 into sky130_fd_sc_hd__a21oi_4.ext:
+Extracting sky130_fd_sc_hd__a21oi_2 into sky130_fd_sc_hd__a21oi_2.ext:
+Extracting sky130_fd_sc_hd__or4_2 into sky130_fd_sc_hd__or4_2.ext:
+Extracting sky130_fd_sc_hd__a311o_1 into sky130_fd_sc_hd__a311o_1.ext:
+Extracting sky130_fd_sc_hd__inv_4 into sky130_fd_sc_hd__inv_4.ext:
+Extracting sky130_fd_sc_hd__a21bo_1 into sky130_fd_sc_hd__a21bo_1.ext:
+Extracting sky130_fd_sc_hd__and2_2 into sky130_fd_sc_hd__and2_2.ext:
+Extracting sky130_fd_sc_hd__nand2b_1 into sky130_fd_sc_hd__nand2b_1.ext:
+Extracting sky130_fd_sc_hd__nor4_4 into sky130_fd_sc_hd__nor4_4.ext:
+Extracting sky130_fd_sc_hd__o2bb2ai_1 into sky130_fd_sc_hd__o2bb2ai_1.ext:
+Extracting sky130_fd_sc_hd__and3b_2 into sky130_fd_sc_hd__and3b_2.ext:
+Extracting sky130_fd_sc_hd__o211ai_1 into sky130_fd_sc_hd__o211ai_1.ext:
+Extracting sky130_fd_sc_hd__and4bb_1 into sky130_fd_sc_hd__and4bb_1.ext:
+Extracting sky130_fd_sc_hd__o31ai_4 into sky130_fd_sc_hd__o31ai_4.ext:
+Extracting sky130_fd_sc_hd__and2b_4 into sky130_fd_sc_hd__and2b_4.ext:
+Extracting sky130_fd_sc_hd__a41o_1 into sky130_fd_sc_hd__a41o_1.ext:
+Extracting sky130_fd_sc_hd__o31a_1 into sky130_fd_sc_hd__o31a_1.ext:
+Extracting sky130_fd_sc_hd__a21boi_1 into sky130_fd_sc_hd__a21boi_1.ext:
+Extracting sky130_fd_sc_hd__nand2b_4 into sky130_fd_sc_hd__nand2b_4.ext:
+Extracting sky130_fd_sc_hd__and2_4 into sky130_fd_sc_hd__and2_4.ext:
+Extracting sky130_fd_sc_hd__and3_4 into sky130_fd_sc_hd__and3_4.ext:
+Extracting sky130_fd_sc_hd__o211ai_2 into sky130_fd_sc_hd__o211ai_2.ext:
+Extracting sky130_fd_sc_hd__nor2_4 into sky130_fd_sc_hd__nor2_4.ext:
+Extracting sky130_fd_sc_hd__o2111ai_1 into sky130_fd_sc_hd__o2111ai_1.ext:
+Extracting sky130_fd_sc_hd__o2111a_1 into sky130_fd_sc_hd__o2111a_1.ext:
+Extracting sky130_fd_sc_hd__a221oi_4 into sky130_fd_sc_hd__a221oi_4.ext:
+Extracting sky130_fd_sc_hd__nand2_2 into sky130_fd_sc_hd__nand2_2.ext:
+Extracting sky130_fd_sc_hd__a221o_2 into sky130_fd_sc_hd__a221o_2.ext:
+Extracting sky130_fd_sc_hd__or4b_2 into sky130_fd_sc_hd__or4b_2.ext:
+Extracting sky130_fd_sc_hd__nand2b_2 into sky130_fd_sc_hd__nand2b_2.ext:
+Extracting sky130_fd_sc_hd__a311o_2 into sky130_fd_sc_hd__a311o_2.ext:
+Extracting sky130_fd_sc_hd__and4b_1 into sky130_fd_sc_hd__and4b_1.ext:
+Extracting sky130_fd_sc_hd__o41a_1 into sky130_fd_sc_hd__o41a_1.ext:
+Extracting sky130_fd_sc_hd__nand4_1 into sky130_fd_sc_hd__nand4_1.ext:
+Extracting sky130_fd_sc_hd__a211o_4 into sky130_fd_sc_hd__a211o_4.ext:
+Extracting sky130_fd_sc_hd__nand3b_4 into sky130_fd_sc_hd__nand3b_4.ext:
+Extracting sky130_fd_sc_hd__nor4b_4 into sky130_fd_sc_hd__nor4b_4.ext:
+Extracting sky130_fd_sc_hd__o211a_4 into sky130_fd_sc_hd__o211a_4.ext:
+Extracting sky130_fd_sc_hd__nor3_2 into sky130_fd_sc_hd__nor3_2.ext:
+Extracting sky130_fd_sc_hd__clkbuf_16 into sky130_fd_sc_hd__clkbuf_16.ext:
+Extracting sky130_fd_sc_hd__a31o_4 into sky130_fd_sc_hd__a31o_4.ext:
+Extracting sky130_fd_sc_hd__xnor2_2 into sky130_fd_sc_hd__xnor2_2.ext:
+Extracting sky130_fd_sc_hd__o221ai_1 into sky130_fd_sc_hd__o221ai_1.ext:
+Extracting sky130_fd_sc_hd__and3b_4 into sky130_fd_sc_hd__and3b_4.ext:
+Extracting sky130_fd_sc_hd__buf_4 into sky130_fd_sc_hd__buf_4.ext:
+Extracting sky130_fd_sc_hd__a31oi_2 into sky130_fd_sc_hd__a31oi_2.ext:
+Extracting sky130_fd_sc_hd__or4bb_1 into sky130_fd_sc_hd__or4bb_1.ext:
+Extracting sky130_fd_sc_hd__nor3b_2 into sky130_fd_sc_hd__nor3b_2.ext:
+Extracting sky130_fd_sc_hd__o21bai_2 into sky130_fd_sc_hd__o21bai_2.ext:
+Extracting sky130_fd_sc_hd__nor3b_1 into sky130_fd_sc_hd__nor3b_1.ext:
+Extracting sky130_fd_sc_hd__a31oi_1 into sky130_fd_sc_hd__a31oi_1.ext:
+Extracting sky130_fd_sc_hd__o21a_2 into sky130_fd_sc_hd__o21a_2.ext:
+Extracting sky130_fd_sc_hd__o21bai_4 into sky130_fd_sc_hd__o21bai_4.ext:
+Extracting sky130_fd_sc_hd__xor2_2 into sky130_fd_sc_hd__xor2_2.ext:
+Extracting sky130_fd_sc_hd__nand3_2 into sky130_fd_sc_hd__nand3_2.ext:
+Extracting sky130_fd_sc_hd__o22ai_1 into sky130_fd_sc_hd__o22ai_1.ext:
+Extracting sky130_fd_sc_hd__a22oi_1 into sky130_fd_sc_hd__a22oi_1.ext:
+Extracting sky130_fd_sc_hd__a311o_4 into sky130_fd_sc_hd__a311o_4.ext:
+Extracting sky130_fd_sc_hd__o311ai_4 into sky130_fd_sc_hd__o311ai_4.ext:
+Extracting sky130_fd_sc_hd__o31ai_2 into sky130_fd_sc_hd__o31ai_2.ext:
+Extracting sky130_fd_sc_hd__nand2_4 into sky130_fd_sc_hd__nand2_4.ext:
+Extracting sky130_fd_sc_hd__conb_1 into sky130_fd_sc_hd__conb_1.ext:
+Extracting picorv32 into picorv32.ext:
+exttospice finished.
+Using technology "sky130A", version 1.0.493-0-g0fe599b

@@ -1,0 +1,32 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: pm32
+Block boundaries: 0 0 138155 148875
+Horizontal Tracks Origin: 340, Count: 219, Step: 680
+Vertical Tracks Origin: 230, Count: 300, Step: 460
+Placement details for the N side
+Virtual pin count:  0
+Actual pin count:  64
+Total pin count:  64
+Tracks count:  300
+Tracks per pin:  4
+Used tracks count:  253
+Unused track count:  47
+Starting track index:  23
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  4
+Total pin count:  4
+Tracks count:  110
+Tracks per pin:  27
+Used tracks count:  82
+Unused track count:  28
+Starting track index:  14
+Placement details for the S side
+Virtual pin count:  0
+Actual pin count:  64
+Total pin count:  64
+Tracks count:  300
+Tracks per pin:  4
+Used tracks count:  253
+Unused track count:  47
+Starting track index:  23

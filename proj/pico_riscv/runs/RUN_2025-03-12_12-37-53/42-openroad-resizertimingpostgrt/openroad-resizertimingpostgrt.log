@@ -1,0 +1,145 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/41-openroad-repairantennas/1-diodeinsertion/picorv32.odb'…
+Reading design constraints file at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/rtl/picorv32.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met4 and clock max routing layer to met4. 
+-congestion_iterations 50 -verbose -allow_congestion
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met4
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 0.6150
+[INFO GRT-0019] Found 167 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 164
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0004] Blockages: 37269
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      84760         39846          52.99%
+met2       Vertical        63570         41652          34.48%
+met3       Horizontal      42380         29101          31.33%
+met4       Vertical        29705         16396          44.80%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 56353
+[INFO GRT-0198] Via related Steiner nodes: 1631
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 72202
+[INFO GRT-0112] Final usage 3D: 266742
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             39846         19881           49.89%             0 /  0 /  0
+met2             41652         20120           48.31%             0 /  0 /  0
+met3             29101          5939           20.41%             0 /  0 /  0
+met4             16396          4196           25.59%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           126995         50136           39.48%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 517789 um
+[INFO GRT-0014] Routed nets: 8306
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0033] No hold violations found.
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          263588.3 u
+legalized HPWL         271929.5 u
+delta HPWL                    3 %
+
+[INFO DPL-0020] Mirrored 3140 instances
+[INFO DPL-0021] HPWL before          271929.5 u
+[INFO DPL-0022] HPWL after           263588.3 u
+[INFO DPL-0023] HPWL delta               -3.1 %
+-congestion_iterations 50 -verbose -allow_congestion
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met4
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 0.6150
+[INFO GRT-0019] Found 167 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 164
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0004] Blockages: 37269
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      84760         39846          52.99%
+met2       Vertical        63570         41652          34.48%
+met3       Horizontal      42380         29101          31.33%
+met4       Vertical        29705         16396          44.80%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 56353
+[INFO GRT-0198] Via related Steiner nodes: 1631
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 72202
+[INFO GRT-0112] Final usage 3D: 266742
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             39846         19881           49.89%             0 /  0 /  0
+met2             41652         20120           48.31%             0 /  0 /  0
+met3             29101          5939           20.41%             0 /  0 /  0
+met4             16396          4196           25.59%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           126995         50136           39.48%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 517789 um
+[INFO GRT-0014] Routed nets: 8306
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               314    1178.63
+  Tap cell                               2623    3281.90
+  Antenna cell                             61     152.65
+  Buffer                                   32     120.12
+  Clock buffer                            186    2521.17
+  Timing Repair Buffer                    166    1232.43
+  Inverter                                102     596.82
+  Clock inverter                          124    1639.07
+  Sequential cell                        1841   37308.28
+  Multi-Input combinational cell         5932   60894.65
+  Total                                 11381  108925.72
+Writing OpenROAD database to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/42-openroad-resizertimingpostgrt/picorv32.odb'…
+Writing netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/42-openroad-resizertimingpostgrt/picorv32.nl.v'…
+Writing powered netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/42-openroad-resizertimingpostgrt/picorv32.pnl.v'…
+Writing layout to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/42-openroad-resizertimingpostgrt/picorv32.def'…
+Writing timing constraints to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_12-37-53/42-openroad-resizertimingpostgrt/picorv32.sdc'…

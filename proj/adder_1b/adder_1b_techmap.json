@@ -1,0 +1,1127 @@
+{
+  "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+  "modules": {
+    "adder_1b": {
+      "attributes": {
+        "hdlname": "adder_1b",
+        "top": "00000000000000000000000000000001",
+        "src": "proj/adder_1b/adder_1b.v:1.1-13.10"
+      },
+      "ports": {
+        "sum": {
+          "direction": "output",
+          "bits": [ 2 ]
+        },
+        "C_out": {
+          "direction": "output",
+          "bits": [ 3 ]
+        },
+        "A": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "B": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "C_in": {
+          "direction": "input",
+          "bits": [ 6 ]
+        }
+      },
+      "cells": {
+        "$auto$simplemap.cc:267:simplemap_mux$109": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 7 ],
+            "S": [ "0" ],
+            "Y": [ 8 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$110": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 9 ],
+            "S": [ "0" ],
+            "Y": [ 10 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$120": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11 ],
+            "B": [ 12 ],
+            "S": [ "0" ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$121": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "B": [ 15 ],
+            "S": [ "0" ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$111": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$112": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$122": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$123": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$100": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 10 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$101": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 8 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$102": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 10 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$113": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ "0" ],
+            "Y": [ 2 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$114": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 22 ],
+            "Y": [ 3 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$115": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 23 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$116": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 13 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$117": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 16 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$118": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 13 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$119": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 16 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$124": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231.18-231.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "B": [ "0" ],
+            "Y": [ 28 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$125": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 29 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$126": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231.10-231.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 28 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$127": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240.12-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "B": [ 30 ],
+            "Y": [ 31 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$128": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231.18-231.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ "0" ],
+            "Y": [ 32 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$129": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 22 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$130": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231.10-231.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 32 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$131": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240.12-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "B": [ 33 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$96": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "B": [ "0" ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$97": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 29 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$98": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 31 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$99": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 8 ],
+            "Y": [ 27 ]
+          }
+        }
+      },
+      "netnames": {
+        "$add$proj/adder_1b/adder_1b.v:10$1.A": {
+          "hide_name": 1,
+          "bits": [ 35 ],
+          "attributes": {
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$1.B": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$1.Y": {
+          "hide_name": 1,
+          "bits": [ 37, 38 ],
+          "attributes": {
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$1_Y": {
+          "hide_name": 1,
+          "bits": [ 11, 14 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28"
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$2.A": {
+          "hide_name": 1,
+          "bits": [ 39, 40 ],
+          "attributes": {
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$2.B": {
+          "hide_name": 1,
+          "bits": [ 41 ],
+          "attributes": {
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$2.Y": {
+          "hide_name": 1,
+          "bits": [ 42, 43 ],
+          "attributes": {
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$2_Y": {
+          "hide_name": 1,
+          "bits": [ 2, 3 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.A": {
+          "hide_name": 1,
+          "bits": [ 5 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:266.22-266.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.AA": {
+          "hide_name": 1,
+          "bits": [ 5, "0" ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:277.21-277.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.A_buf": {
+          "hide_name": 1,
+          "bits": [ 5, "0" ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:282.21-282.26"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.B": {
+          "hide_name": 1,
+          "bits": [ 4 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:268.22-268.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.BB": {
+          "hide_name": 1,
+          "bits": [ 8, 10 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.21-279.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.BI": {
+          "hide_name": 1,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:272.12-272.14"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.B_buf": {
+          "hide_name": 1,
+          "bits": [ 4, "0" ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:282.28-282.33"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.CI": {
+          "hide_name": 1,
+          "bits": [ 45 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:272.8-272.10"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.CO": {
+          "hide_name": 1,
+          "bits": [ 29, 31 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:274.23-274.25"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.X": {
+          "hide_name": 1,
+          "bits": [ 27, 17 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:270.23-270.24"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.Y": {
+          "hide_name": 1,
+          "bits": [ 11, 14 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:270.26-270.27"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.CI": {
+          "hide_name": 1,
+          "bits": [ 46 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:215.8-215.10"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.CO": {
+          "hide_name": 1,
+          "bits": [ 29, 31 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:218.21-218.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.G": {
+          "hide_name": 1,
+          "bits": [ 18, 19 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:214.23-214.24"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.P": {
+          "hide_name": 1,
+          "bits": [ 27, 17 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:214.20-214.21"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu._TECHMAP_DONE_": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "1", "0", "1", "1", "1", "0", "1", "1", "0", "0", "1", "1", "1", "0", "1", "0", "0", "0", "0", "1", "1", "0", "0", "1", "1", "0", "0", "1", "1", "0", "1", "0", "1", "1", "0", "1", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "1", "1", "1", "0", "0", "0", "0", "0", "1", "1", "1", "0", "1", "1", "1", "1", "0", "1", "1", "0", "0", "0", "0", "0", "0", "1", "0", "0", "1", "1", "0", "1", "1", "1", "0", "0", "1", "1", "0", "0", "0", "1", "1", "0", "1", "1", "1", "1", "0", "1", "1", "0", "0", "1", "0", "0", "1", "1", "1", "0", "0", "0", "0", "0", "1", "1", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "attributes": {
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.g": {
+          "hide_name": 1,
+          "bits": [ 29, 31 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:222.21-222.22"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.i": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "signed": 1,
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:220.10-220.11"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.j": {
+          "hide_name": 1,
+          "bits": [ "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "signed": 1,
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:220.13-220.14"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.p": {
+          "hide_name": 1,
+          "bits": [ 27, 47 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:222.18-222.19",
+            "unused_bits": "1 "
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:501:replace_alu$81": {
+          "hide_name": 1,
+          "bits": [ 27, 17 ],
+          "attributes": {
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:502:replace_alu$82": {
+          "hide_name": 1,
+          "bits": [ 29, 31 ],
+          "attributes": {
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.A": {
+          "hide_name": 1,
+          "bits": [ 6 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:266.22-266.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.AA": {
+          "hide_name": 1,
+          "bits": [ 6, "0" ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:277.21-277.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.A_buf": {
+          "hide_name": 1,
+          "bits": [ 6, "0" ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:282.21-282.26"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.B": {
+          "hide_name": 1,
+          "bits": [ 11, 14 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:268.22-268.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.BB": {
+          "hide_name": 1,
+          "bits": [ 13, 16 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.21-279.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.BI": {
+          "hide_name": 1,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:272.12-272.14"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.B_buf": {
+          "hide_name": 1,
+          "bits": [ 11, 14 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:282.28-282.33"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.CI": {
+          "hide_name": 1,
+          "bits": [ 49 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:272.8-272.10"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.CO": {
+          "hide_name": 1,
+          "bits": [ 22, 23 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:274.23-274.25"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.X": {
+          "hide_name": 1,
+          "bits": [ 20, 21 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:270.23-270.24"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.Y": {
+          "hide_name": 1,
+          "bits": [ 2, 3 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:270.26-270.27"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.CI": {
+          "hide_name": 1,
+          "bits": [ 50 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:215.8-215.10"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.CO": {
+          "hide_name": 1,
+          "bits": [ 22, 23 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:218.21-218.23"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.G": {
+          "hide_name": 1,
+          "bits": [ 25, 26 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:214.23-214.24"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.P": {
+          "hide_name": 1,
+          "bits": [ 20, 21 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:214.20-214.21"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu._TECHMAP_DONE_": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "1", "0", "1", "1", "1", "0", "1", "1", "0", "0", "1", "1", "1", "0", "1", "0", "0", "0", "0", "1", "1", "0", "0", "1", "1", "0", "0", "1", "1", "0", "1", "0", "1", "1", "0", "1", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "1", "1", "1", "0", "0", "0", "0", "0", "1", "1", "1", "0", "1", "1", "1", "1", "0", "1", "1", "0", "0", "0", "0", "0", "0", "1", "0", "0", "1", "1", "0", "1", "1", "1", "0", "0", "1", "1", "0", "0", "0", "1", "1", "0", "1", "1", "1", "1", "0", "1", "1", "0", "0", "1", "0", "0", "1", "1", "1", "0", "0", "0", "0", "0", "1", "1", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "attributes": {
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.g": {
+          "hide_name": 1,
+          "bits": [ 22, 23 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:222.21-222.22"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.i": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "signed": 1,
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:220.10-220.11"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.j": {
+          "hide_name": 1,
+          "bits": [ "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "signed": 1,
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:220.13-220.14"
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.p": {
+          "hide_name": 1,
+          "bits": [ 20, 51 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:222.18-222.19",
+            "unused_bits": "1 "
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:501:replace_alu$84": {
+          "hide_name": 1,
+          "bits": [ 20, 21 ],
+          "attributes": {
+          }
+        },
+        "$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:502:replace_alu$85": {
+          "hide_name": 1,
+          "bits": [ 22, 23 ],
+          "attributes": {
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.$and$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286$88_Y": {
+          "hide_name": 1,
+          "bits": [ 18, 19 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.42-286.49"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.$not$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279$86_Y": {
+          "hide_name": 1,
+          "bits": [ 7, 9 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.31-279.37"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.$ternary$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279$87_Y": {
+          "hide_name": 1,
+          "bits": [ 8, 10 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.26-279.45"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.$xor$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288$89_Y": {
+          "hide_name": 1,
+          "bits": [ 27, 17 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288.13-288.20"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.$xor$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289$90_Y": {
+          "hide_name": 1,
+          "bits": [ 11, 14, 34 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.$and$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231$104_Y": {
+          "hide_name": 1,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231.18-231.27"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$1.$auto$alumacc.cc:485:replace_alu$80.lcu.$and$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240$106_Y": {
+          "hide_name": 1,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240.19-240.41"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.$and$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286$93_Y": {
+          "hide_name": 1,
+          "bits": [ 25, 26 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.42-286.49"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.$not$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279$91_Y": {
+          "hide_name": 1,
+          "bits": [ 12, 15 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.31-279.37"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.$ternary$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279$92_Y": {
+          "hide_name": 1,
+          "bits": [ 13, 16 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:279.26-279.45"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.$xor$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288$94_Y": {
+          "hide_name": 1,
+          "bits": [ 20, 21 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:288.13-288.20"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.$xor$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289$95_Y": {
+          "hide_name": 1,
+          "bits": [ 2, 3, 24 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:289.13-289.25"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.$and$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231$104_Y": {
+          "hide_name": 1,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:231.18-231.27"
+          }
+        },
+        "$techmap$techmap$add$proj/adder_1b/adder_1b.v:10$2.$auto$alumacc.cc:485:replace_alu$83.lcu.$and$/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240$106_Y": {
+          "hide_name": 1,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:286.27-286.69|/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v:240.19-240.41"
+          }
+        },
+        "A": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:5.11-5.12"
+          }
+        },
+        "B": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:6.11-6.12"
+          }
+        },
+        "C_in": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:7.11-7.15"
+          }
+        },
+        "C_out": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:3.12-3.17"
+          }
+        },
+        "sum": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:2.12-2.15"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/27-openroad-globalplacement/picorv32.odb'…
+Reading design constraints file at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/rtl/picorv32.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO RSZ-0027] Inserted 66 input buffers.
+[INFO RSZ-0028] Inserted 68 output buffers.
+[INFO RSZ-0058] Using max wire length 5786um.
+Iteration | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------
+        0 |       0 |       0 |             0 |      8110
+      100 |      90 |       0 |             6 |      8010
+      200 |     139 |       0 |            10 |      7910
+      300 |     170 |       0 |            13 |      7810
+      400 |     211 |       0 |            16 |      7710
+      500 |     270 |       0 |            18 |      7610
+      600 |     317 |       0 |            23 |      7510
+      700 |     387 |       0 |            26 |      7410
+      800 |     447 |       0 |            28 |      7310
+      900 |     482 |       0 |            28 |      7210
+     1000 |     553 |       0 |            30 |      7110
+     1100 |     599 |       0 |            32 |      7010
+     1200 |     671 |       0 |            35 |      6910
+     1300 |     727 |       0 |            35 |      6810
+     1400 |     772 |       0 |            39 |      6710
+     1500 |     836 |       0 |            42 |      6610
+     1600 |     909 |       0 |            44 |      6510
+     1700 |     976 |       0 |            45 |      6410
+     1800 |    1016 |       0 |            47 |      6310
+     1900 |    1104 |       0 |            47 |      6210
+     2000 |    1175 |       0 |            50 |      6110
+     2100 |    1223 |       0 |            50 |      6010
+     2200 |    1315 |       0 |            50 |      5910
+     2300 |    1354 |       0 |            51 |      5810
+     2400 |    1356 |       0 |            51 |      5710
+     2500 |    1417 |       0 |            51 |      5610
+     2600 |    1492 |       0 |            51 |      5510
+     2700 |    1568 |       0 |            52 |      5410
+     2800 |    1609 |       0 |            52 |      5310
+     2900 |    1687 |       0 |            53 |      5210
+     3000 |    1773 |       0 |            54 |      5110
+     3100 |    1866 |       0 |            54 |      5010
+     3200 |    1938 |       0 |            54 |      4910
+     3300 |    2020 |       0 |            54 |      4810
+     3400 |    2097 |       0 |            55 |      4710
+     3500 |    2190 |       0 |            55 |      4610
+     3600 |    2282 |       0 |            55 |      4510
+     3700 |    2357 |       0 |            56 |      4410
+     3800 |    2433 |       0 |            56 |      4310
+     3900 |    2507 |       0 |            57 |      4210
+     4000 |    2591 |       0 |            57 |      4110
+     4100 |    2677 |       0 |            57 |      4010
+     4200 |    2750 |       0 |            57 |      3910
+     4300 |    2815 |       0 |            58 |      3810
+     4400 |    2896 |       0 |            58 |      3710
+     4500 |    2970 |       0 |            58 |      3610
+     4600 |    3049 |       1 |            59 |      3510
+     4700 |    3127 |       1 |            59 |      3410
+     4800 |    3203 |       1 |            59 |      3310
+     4900 |    3284 |       3 |            61 |      3210
+     5000 |    3381 |       3 |            61 |      3110
+     5100 |    3481 |       3 |            61 |      3010
+     5200 |    3580 |       4 |            63 |      2910
+     5300 |    3677 |       6 |            65 |      2810
+     5400 |    3726 |       6 |            65 |      2710
+     5500 |    3791 |       6 |            65 |      2610
+     5600 |    3855 |       6 |            65 |      2510
+     5700 |    3917 |       6 |            65 |      2410
+     5800 |    3983 |       6 |            65 |      2310
+     5900 |    4048 |       7 |            66 |      2210
+     6000 |    4144 |       8 |            69 |      2110
+     6100 |    4162 |       8 |            70 |      2010
+     6200 |    4230 |       8 |            70 |      1910
+     6300 |    4320 |       8 |            70 |      1810
+     6400 |    4389 |       8 |            70 |      1710
+     6500 |    4469 |      18 |            72 |      1610
+     6600 |    4561 |      18 |            72 |      1510
+     6700 |    4635 |      18 |            72 |      1410
+     6800 |    4727 |      18 |            72 |      1310
+     6900 |    4827 |      18 |            72 |      1210
+     7000 |    4911 |      18 |            72 |      1110
+     7100 |    5010 |      18 |            72 |      1010
+     7200 |    5110 |      18 |            72 |       910
+     7300 |    5210 |      18 |            72 |       810
+     7400 |    5310 |      18 |            72 |       710
+     7500 |    5410 |      18 |            72 |       610
+     7600 |    5510 |      18 |            72 |       510
+     7700 |    5610 |      18 |            72 |       410
+     7800 |    5710 |      18 |            72 |       310
+     7900 |    5810 |      31 |            75 |       210
+     8000 |    5904 |      31 |            76 |       110
+     8100 |    5937 |      31 |            76 |        10
+    final |    5937 |      31 |            76 |         0
+---------------------------------------------------------
+[INFO RSZ-0034] Found 76 slew violations.
+[INFO RSZ-0036] Found 12 capacitance violations.
+[INFO RSZ-0038] Inserted 31 buffers in 76 nets.
+[INFO RSZ-0039] Resized 5937 instances.
+[INFO RSZ-0042] Inserted 2 tie sky130_fd_sc_hd__conb_1 instances.
+Placement Analysis
+---------------------------------
+total displacement      26881.9 u
+average displacement        2.4 u
+max displacement           19.4 u
+original HPWL          221507.6 u
+legalized HPWL         250277.4 u
+delta HPWL                   13 %
+
+[INFO DPL-0020] Mirrored 2972 instances
+[INFO DPL-0021] HPWL before          250277.4 u
+[INFO DPL-0022] HPWL after           242656.4 u
+[INFO DPL-0023] HPWL delta               -3.0 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               314    1178.63
+  Tap cell                               2623    3281.90
+  Buffer                                   32     120.12
+  Timing Repair Buffer                    165    1203.65
+  Inverter                                102     595.57
+  Sequential cell                        1841   37294.52
+  Multi-Input combinational cell         5932   60854.61
+  Total                                 11009  104529.00
+Writing OpenROAD database to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/31-openroad-repairdesignpostgpl/picorv32.odb'…
+Writing netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/31-openroad-repairdesignpostgpl/picorv32.nl.v'…
+Writing powered netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/31-openroad-repairdesignpostgpl/picorv32.pnl.v'…
+Writing layout to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/31-openroad-repairdesignpostgpl/picorv32.def'…
+Writing timing constraints to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/31-openroad-repairdesignpostgpl/picorv32.sdc'…

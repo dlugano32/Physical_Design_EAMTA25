@@ -1,0 +1,95 @@
+Reading OpenROAD database at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_17-00-30/20-openroad-generatepdn/picorv32.odb'…
+Reading library file at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading design constraints file at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/rtl/picorv32.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
++ global_placement -density 0.7 -skip_io -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 424.120 418.880 ) um
+[INFO GPL-0006] NumInstances:             10639
+[INFO GPL-0007] NumPlaceInstances:         7907
+[INFO GPL-0008] NumFixedInstances:         2732
+[INFO GPL-0009] NumDummyInstances:            0
+[INFO GPL-0010] NumNets:                   7974
+[INFO GPL-0011] NumPins:                  31495
+[INFO GPL-0012] DieBBox:  (  0.000  0.000 ) ( 430.000 430.000 ) um
+[INFO GPL-0013] CoreBBox: (  5.520 10.880 ) ( 424.120 418.880 ) um
+[INFO GPL-0016] CoreArea:            170788.800 um^2
+[INFO GPL-0017] NonPlaceInstsArea:     4168.998 um^2
+[INFO GPL-0018] PlaceInstsArea:      103261.536 um^2
+[INFO GPL-0019] Util:                    61.974 %
+[INFO GPL-0020] StdInstsArea:        103261.536 um^2
+[INFO GPL-0021] MacroInstsArea:           0.000 um^2
+[INFO GPL-0031] FillerInit:NumGCells:      8938
+[INFO GPL-0032] FillerInit:NumGNets:       7974
+[INFO GPL-0033] FillerInit:NumGPins:      31495
+[INFO GPL-0023] TargetDensity:            0.700
+[INFO GPL-0024] AvrgPlaceInstArea:       13.060 um^2
+[INFO GPL-0025] IdealBinArea:            18.656 um^2
+[INFO GPL-0026] IdealBinCnt:               9154
+[INFO GPL-0027] TotalBinArea:        170788.800 um^2
+[INFO GPL-0028] BinCnt:        64     64
+[INFO GPL-0029] BinSize: (  6.541  6.375 )
+[INFO GPL-0030] NumBins: 4096
+[NesterovSolve] Iter:    1 overflow: 0.999 HPWL: 22767655
+[NesterovSolve] Iter:   10 overflow: 0.998 HPWL: 14813005
+[NesterovSolve] Iter:   20 overflow: 0.998 HPWL: 14665888
+[NesterovSolve] Iter:   30 overflow: 0.998 HPWL: 14623720
+[NesterovSolve] Iter:   40 overflow: 0.998 HPWL: 14607422
+[NesterovSolve] Iter:   50 overflow: 0.998 HPWL: 14603175
+[NesterovSolve] Iter:   60 overflow: 0.998 HPWL: 14609925
+[NesterovSolve] Iter:   70 overflow: 0.998 HPWL: 14630448
+[NesterovSolve] Iter:   80 overflow: 0.998 HPWL: 14670697
+[NesterovSolve] Iter:   90 overflow: 0.997 HPWL: 14763127
+[NesterovSolve] Iter:  100 overflow: 0.997 HPWL: 14987520
+[NesterovSolve] Iter:  110 overflow: 0.996 HPWL: 15568018
+[NesterovSolve] Iter:  120 overflow: 0.994 HPWL: 16759388
+[NesterovSolve] Iter:  130 overflow: 0.993 HPWL: 18640431
+[NesterovSolve] Iter:  140 overflow: 0.991 HPWL: 21687562
+[NesterovSolve] Iter:  150 overflow: 0.984 HPWL: 27093285
+[NesterovSolve] Iter:  160 overflow: 0.975 HPWL: 33766592
+[NesterovSolve] Iter:  170 overflow: 0.965 HPWL: 40087476
+[NesterovSolve] Iter:  180 overflow: 0.955 HPWL: 46891363
+[NesterovSolve] Iter:  190 overflow: 0.939 HPWL: 55787095
+[NesterovSolve] Iter:  200 overflow: 0.915 HPWL: 66360933
+[NesterovSolve] Iter:  210 overflow: 0.887 HPWL: 77339246
+[NesterovSolve] Iter:  220 overflow: 0.856 HPWL: 88001077
+[NesterovSolve] Iter:  230 overflow: 0.822 HPWL: 98413958
+[NesterovSolve] Iter:  240 overflow: 0.783 HPWL: 108934004
+[NesterovSolve] Iter:  250 overflow: 0.741 HPWL: 119640438
+[NesterovSolve] Iter:  260 overflow: 0.698 HPWL: 129731080
+[NesterovSolve] Iter:  270 overflow: 0.651 HPWL: 140321480
+[NesterovSolve] Iter:  280 overflow: 0.602 HPWL: 149981022
+[NesterovSolve] Iter:  290 overflow: 0.561 HPWL: 157888147
+[NesterovSolve] Iter:  300 overflow: 0.509 HPWL: 164486894
+[NesterovSolve] Iter:  310 overflow: 0.456 HPWL: 169795308
+[NesterovSolve] Iter:  320 overflow: 0.412 HPWL: 173477447
+[NesterovSolve] Iter:  330 overflow: 0.369 HPWL: 177538688
+[NesterovSolve] Iter:  340 overflow: 0.327 HPWL: 178250699
+[NesterovSolve] Iter:  350 overflow: 0.302 HPWL: 178581117
+[NesterovSolve] Iter:  360 overflow: 0.272 HPWL: 178847550
+[NesterovSolve] Iter:  370 overflow: 0.239 HPWL: 178683346
+[NesterovSolve] Iter:  380 overflow: 0.216 HPWL: 178869304
+[NesterovSolve] Iter:  390 overflow: 0.191 HPWL: 178966508
+[NesterovSolve] Iter:  400 overflow: 0.167 HPWL: 179381217
+[NesterovSolve] Iter:  410 overflow: 0.145 HPWL: 179714399
+[NesterovSolve] Iter:  420 overflow: 0.121 HPWL: 179970539
+[NesterovSolve] Iter:  430 overflow: 0.102 HPWL: 180617533
+[NesterovSolve] Finished with Overflow: 0.098327
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               300    1126.08
+  Tap cell                               2432    3042.92
+  Buffer                                   32     120.12
+  Inverter                                102     382.87
+  Sequential cell                        1841   39158.81
+  Multi-Input combinational cell         5932   63599.75
+  Total                                 10639  107430.53
+Writing OpenROAD database to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_17-00-30/23-openroad-globalplacementskipio/picorv32.odb'…
+Writing netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_17-00-30/23-openroad-globalplacementskipio/picorv32.nl.v'…
+Writing powered netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_17-00-30/23-openroad-globalplacementskipio/picorv32.pnl.v'…
+Writing layout to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_17-00-30/23-openroad-globalplacementskipio/picorv32.def'…
+Writing timing constraints to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_17-00-30/23-openroad-globalplacementskipio/picorv32.sdc'…

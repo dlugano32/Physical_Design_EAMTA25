@@ -1,0 +1,58 @@
+173. Printing statistics.
+
+=== picorv32 ===
+
+   Number of wires:               8023
+   Number of wire bits:          10532
+   Number of public wires:         150
+   Number of public wire bits:    2105
+   Number of ports:                 10
+   Number of port bits:            137
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              10169
+     $_ANDNOT_                    1704
+     $_AND_                        509
+     $_DFFE_PP_                   1375
+     $_DFF_P_                      124
+     $_MUX_                       3135
+     $_NAND_                       321
+     $_NOR_                        186
+     $_NOT_                        221
+     $_ORNOT_                      204
+     $_OR_                        1512
+     $_SDFFCE_PN0P_                 35
+     $_SDFFCE_PP0P_                 10
+     $_SDFFCE_PP1P_                  1
+     $_SDFFE_PN0P_                 160
+     $_SDFFE_PN1P_                  32
+     $_SDFFE_PP0P_                   1
+     $_SDFFE_PP1P_                   3
+     $_SDFF_PN0_                    98
+     $_SDFF_PP0_                     2
+     $_XNOR_                       104
+     $_XOR_                        432
+
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_DFF_P_ is unknown!
+   Area for cell type $_DFFE_PP_ is unknown!
+   Area for cell type $_SDFF_PN0_ is unknown!
+   Area for cell type $_SDFF_PP0_ is unknown!
+   Area for cell type $_SDFFE_PN0P_ is unknown!
+   Area for cell type $_SDFFE_PN1P_ is unknown!
+   Area for cell type $_SDFFE_PP0P_ is unknown!
+   Area for cell type $_SDFFE_PP1P_ is unknown!
+   Area for cell type $_SDFFCE_PN0P_ is unknown!
+   Area for cell type $_SDFFCE_PP0P_ is unknown!
+   Area for cell type $_SDFFCE_PP1P_ is unknown!
+

@@ -1,0 +1,132 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/33-openroad-detailedplacement/picorv32.odb'…
+Reading design constraints file at '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/rtl/picorv32.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO] Configuring cts characterization…
+[INFO] Performing clock tree synthesis…
+[INFO] Looking for the following net(s): clk
+[INFO] Running Clock Tree Synthesis…
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_2
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "core_clock".
+[INFO CTS-0010]  Clock net "clk" has 1841 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 3 buffer(s) types.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 1841.
+[INFO CTS-0029]  Sinks will be clustered in groups of up to 25 and with maximum cluster diameter of 50.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 25 and clustering diameter of 50.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 144.
+[INFO CTS-0024]  Normalized sink region: [(0.898292, 2.20126), (31.5251, 31.8522)].
+[INFO CTS-0025]     Width:  30.6268.
+[INFO CTS-0026]     Height: 29.6509.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 72
+    Sub-region size: 15.3134 X 29.6509
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 36
+    Sub-region size: 15.3134 X 14.8255
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 18
+    Sub-region size: 7.6567 X 14.8255
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 9
+    Sub-region size: 7.6567 X 7.4127
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 144.
+[INFO CTS-0018]     Created 160 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 160 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 4:4, 5:2, 6:5, 7:6, 8:16, 9:13, 10:11, 11:19, 12:13, 13:6, 14:16, 15:11, 16:8, 17:6, 18:3, 19:1, 20:2, 21:8, 22:3, 23:2, 24:1, 25:2..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 1980
+[INFO CTS-0100]  Leaf buffers 143
+[INFO CTS-0101]  Average sink wire length 699.54 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 139
+[INFO] Repairing long wires on clock nets…
+[INFO RSZ-0058] Using max wire length 5786um.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               314    1178.63
+  Tap cell                               2623    3281.90
+  Buffer                                   32     120.12
+  Clock buffer                            179    2424.83
+  Timing Repair Buffer                    165    1203.65
+  Inverter                                102     595.57
+  Clock inverter                          120    1591.53
+  Sequential cell                        1841   37294.52
+  Multi-Input combinational cell         5932   60854.61
+  Total                                 11308  108545.35
+Writing OpenROAD database to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.odb'…
+Writing netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.nl.v'…
+Writing powered netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.pnl.v'…
+Writing layout to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.def'…
+Writing timing constraints to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.sdc'…
+[INFO] Legalizing…
+Placement Analysis
+---------------------------------
+total displacement       4276.2 u
+average displacement        0.4 u
+max displacement           16.6 u
+original HPWL          253919.2 u
+legalized HPWL         265318.9 u
+delta HPWL                    4 %
+
+[INFO DPL-0020] Mirrored 3121 instances
+[INFO DPL-0021] HPWL before          265318.9 u
+[INFO DPL-0022] HPWL after           257007.0 u
+[INFO DPL-0023] HPWL delta               -3.1 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               314    1178.63
+  Tap cell                               2623    3281.90
+  Buffer                                   32     120.12
+  Clock buffer                            179    2424.83
+  Timing Repair Buffer                    165    1203.65
+  Inverter                                102     595.57
+  Clock inverter                          120    1591.53
+  Sequential cell                        1841   37294.52
+  Multi-Input combinational cell         5932   60854.61
+  Total                                 11308  108545.35
+Writing OpenROAD database to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.odb'…
+Writing netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.nl.v'…
+Writing powered netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.pnl.v'…
+Writing layout to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.def'…
+Writing timing constraints to '/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/34-openroad-cts/picorv32.sdc'…
+%OL_CREATE_REPORT cts.rpt
+[INFO CTS-0003] Total number of Clock Roots: 1.
+[INFO CTS-0004] Total number of Buffers Inserted: 160.
+[INFO CTS-0005] Total number of Clock Subnets: 160.
+[INFO CTS-0006] Total number of Sinks: 1841.
+%OL_END_REPORT

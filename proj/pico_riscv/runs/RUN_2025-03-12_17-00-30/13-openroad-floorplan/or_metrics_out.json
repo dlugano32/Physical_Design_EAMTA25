@@ -1,0 +1,21 @@
+{
+	"design__die__bbox": "0.0 0.0 430.0 430.0",
+	"design__core__bbox": "5.52 10.88 424.12 418.88",
+	"design__io": 137,
+	"design__die__area": 184900,
+	"design__core__area": 170789,
+	"design__instance__count": 7907,
+	"design__instance__area": 103262,
+	"design__instance__count__stdcell": 7907,
+	"design__instance__area__stdcell": 103262,
+	"design__instance__count__macros": 0,
+	"design__instance__area__macros": 0,
+	"design__instance__utilization": 0.604615,
+	"design__instance__utilization__stdcell": 0.604615,
+	"design__instance__count__class:buffer": 32,
+	"design__instance__count__class:inverter": 102,
+	"design__instance__count__class:sequential_cell": 1841,
+	"design__instance__count__class:multi_input_combinational_cell": 5932,
+	"flow__warnings__count": 2,
+	"flow__errors__count": 0
+}

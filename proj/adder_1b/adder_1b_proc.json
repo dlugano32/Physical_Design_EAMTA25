@@ -1,0 +1,135 @@
+{
+  "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+  "modules": {
+    "adder_1b": {
+      "attributes": {
+        "hdlname": "adder_1b",
+        "top": "00000000000000000000000000000001",
+        "src": "proj/adder_1b/adder_1b.v:1.1-13.10"
+      },
+      "ports": {
+        "sum": {
+          "direction": "output",
+          "bits": [ 2 ]
+        },
+        "C_out": {
+          "direction": "output",
+          "bits": [ 3 ]
+        },
+        "A": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "B": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "C_in": {
+          "direction": "input",
+          "bits": [ 6 ]
+        }
+      },
+      "cells": {
+        "$add$proj/adder_1b/adder_1b.v:10$1": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 5 ],
+            "Y": [ 7, 8 ]
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$2": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 8 ],
+            "B": [ 6 ],
+            "Y": [ 2, 3 ]
+          }
+        }
+      },
+      "netnames": {
+        "$add$proj/adder_1b/adder_1b.v:10$1_Y": {
+          "hide_name": 1,
+          "bits": [ 7, 8 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.28"
+          }
+        },
+        "$add$proj/adder_1b/adder_1b.v:10$2_Y": {
+          "hide_name": 1,
+          "bits": [ 2, 3 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:10.23-10.35"
+          }
+        },
+        "A": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:5.11-5.12"
+          }
+        },
+        "B": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:6.11-6.12"
+          }
+        },
+        "C_in": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:7.11-7.15"
+          }
+        },
+        "C_out": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:3.12-3.17"
+          }
+        },
+        "sum": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "proj/adder_1b/adder_1b.v:2.12-2.15"
+          }
+        }
+      }
+    }
+  }
+}

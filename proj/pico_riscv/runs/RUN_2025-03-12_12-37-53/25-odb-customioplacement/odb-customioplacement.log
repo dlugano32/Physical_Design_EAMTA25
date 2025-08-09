@@ -1,0 +1,41 @@
+[WARNING ORD-0039] .openroad ignored with -python
+Top-level design name: picorv32
+Block boundaries: 0 0 450000 450000
+Horizontal Tracks Origin: 340, Count: 662, Step: 680
+Vertical Tracks Origin: 230, Count: 978, Step: 460
+Placement details for the N side
+Virtual pin count:  0
+Actual pin count:  37
+Total pin count:  37
+Tracks count:  978
+Tracks per pin:  26
+Used tracks count:  937
+Unused track count:  41
+Starting track index:  20
+Placement details for the E side
+Virtual pin count:  0
+Actual pin count:  32
+Total pin count:  32
+Tracks count:  331
+Tracks per pin:  10
+Used tracks count:  311
+Unused track count:  20
+Starting track index:  10
+Placement details for the W side
+Virtual pin count:  0
+Actual pin count:  36
+Total pin count:  36
+Tracks count:  331
+Tracks per pin:  9
+Used tracks count:  316
+Unused track count:  15
+Starting track index:  7
+Placement details for the S side
+Virtual pin count:  0
+Actual pin count:  32
+Total pin count:  32
+Tracks count:  978
+Tracks per pin:  30
+Used tracks count:  931
+Unused track count:  47
+Starting track index:  23

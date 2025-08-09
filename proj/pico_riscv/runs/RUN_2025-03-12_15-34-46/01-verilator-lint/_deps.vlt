@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/tmp/959593e0232b4b618bdaaafa86a5d93d.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/dlugano/Cursos/PhysicalDesign/proj/pico_riscv/runs/RUN_2025-03-12_15-34-46/tmp/959593e0232b4b618bdaaafa86a5d93d.bb.v"

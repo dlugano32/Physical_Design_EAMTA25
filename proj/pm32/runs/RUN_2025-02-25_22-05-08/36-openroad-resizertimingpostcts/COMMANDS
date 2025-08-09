@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/dlugano/Cursos/PhysicalDesign/my_designs/pm32/runs/RUN_2025-02-25_22-05-08/36-openroad-resizertimingpostcts/or_metrics_out.json /nix/store/ss2cw3sxbrwwx9jl0rrppbw4kgcmgi2n-python3-3.11.9-env/lib/python3.11/site-packages/openlane/scripts/openroad/rsz_timing_postcts.tcl

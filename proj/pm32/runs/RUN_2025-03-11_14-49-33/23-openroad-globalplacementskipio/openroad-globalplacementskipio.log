@@ -1,0 +1,93 @@
+Reading OpenROAD database at '/home/dlugano/Cursos/PhysicalDesign/proj/pm32/runs/RUN_2025-03-11_14-49-33/20-openroad-generatepdn/pm32.odb'…
+Reading library file at '/home/dlugano/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading design constraints file at '/nix/store/ss2cw3sxbrwwx9jl0rrppbw4kgcmgi2n-python3-3.11.9-env/lib/python3.11/site-packages/openlane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 3
+[INFO] Setting input delay to: 3
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
++ global_placement -density 0.5 -skip_io -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 147.200 152.320 ) um
+[INFO GPL-0006] NumInstances:              1056
+[INFO GPL-0007] NumPlaceInstances:          682
+[INFO GPL-0008] NumFixedInstances:          374
+[INFO GPL-0009] NumDummyInstances:            0
+[INFO GPL-0010] NumNets:                    749
+[INFO GPL-0011] NumPins:                   2329
+[INFO GPL-0012] DieBBox:  (  0.000  0.000 ) ( 153.155 163.875 ) um
+[INFO GPL-0013] CoreBBox: (  5.520 10.880 ) ( 147.200 152.320 ) um
+[INFO GPL-0016] CoreArea:             20039.219 um^2
+[INFO GPL-0017] NonPlaceInstsArea:      728.198 um^2
+[INFO GPL-0018] PlaceInstsArea:        8078.998 um^2
+[INFO GPL-0019] Util:                    41.836 %
+[INFO GPL-0020] StdInstsArea:          8078.998 um^2
+[INFO GPL-0021] MacroInstsArea:           0.000 um^2
+[INFO GPL-0031] FillerInit:NumGCells:       819
+[INFO GPL-0032] FillerInit:NumGNets:        749
+[INFO GPL-0033] FillerInit:NumGPins:       2329
+[INFO GPL-0023] TargetDensity:            0.500
+[INFO GPL-0024] AvrgPlaceInstArea:       11.846 um^2
+[INFO GPL-0025] IdealBinArea:            23.692 um^2
+[INFO GPL-0026] IdealBinCnt:                845
+[INFO GPL-0027] TotalBinArea:         20039.219 um^2
+[INFO GPL-0028] BinCnt:        16     16
+[INFO GPL-0029] BinSize: (  8.855  8.840 )
+[INFO GPL-0030] NumBins: 256
+[NesterovSolve] Iter:    1 overflow: 0.981 HPWL: 2463467
+[NesterovSolve] Iter:   10 overflow: 0.980 HPWL: 1874331
+[NesterovSolve] Iter:   20 overflow: 0.978 HPWL: 1882096
+[NesterovSolve] Iter:   30 overflow: 0.977 HPWL: 1886302
+[NesterovSolve] Iter:   40 overflow: 0.976 HPWL: 1887285
+[NesterovSolve] Iter:   50 overflow: 0.976 HPWL: 1888125
+[NesterovSolve] Iter:   60 overflow: 0.975 HPWL: 1890435
+[NesterovSolve] Iter:   70 overflow: 0.974 HPWL: 1895267
+[NesterovSolve] Iter:   80 overflow: 0.973 HPWL: 1904076
+[NesterovSolve] Iter:   90 overflow: 0.970 HPWL: 1920174
+[NesterovSolve] Iter:  100 overflow: 0.963 HPWL: 1948491
+[NesterovSolve] Iter:  110 overflow: 0.961 HPWL: 1997437
+[NesterovSolve] Iter:  120 overflow: 0.958 HPWL: 2113977
+[NesterovSolve] Iter:  130 overflow: 0.942 HPWL: 2253824
+[NesterovSolve] Iter:  140 overflow: 0.920 HPWL: 2348983
+[NesterovSolve] Iter:  150 overflow: 0.898 HPWL: 2382466
+[NesterovSolve] Iter:  160 overflow: 0.858 HPWL: 2519962
+[NesterovSolve] Iter:  170 overflow: 0.808 HPWL: 2727629
+[NesterovSolve] Iter:  180 overflow: 0.765 HPWL: 2883467
+[NesterovSolve] Iter:  190 overflow: 0.716 HPWL: 3128038
+[NesterovSolve] Iter:  200 overflow: 0.669 HPWL: 3293516
+[NesterovSolve] Iter:  210 overflow: 0.626 HPWL: 3361773
+[NesterovSolve] Iter:  220 overflow: 0.573 HPWL: 3448692
+[NesterovSolve] Iter:  230 overflow: 0.532 HPWL: 3609972
+[NesterovSolve] Iter:  240 overflow: 0.481 HPWL: 3683409
+[NesterovSolve] Iter:  250 overflow: 0.436 HPWL: 3773595
+[NesterovSolve] Iter:  260 overflow: 0.380 HPWL: 3832746
+[NesterovSolve] Iter:  270 overflow: 0.354 HPWL: 3926648
+[NesterovSolve] Iter:  280 overflow: 0.309 HPWL: 3987257
+[NesterovSolve] Iter:  290 overflow: 0.286 HPWL: 4017501
+[NesterovSolve] Iter:  300 overflow: 0.243 HPWL: 4079562
+[NesterovSolve] Iter:  310 overflow: 0.231 HPWL: 4093940
+[NesterovSolve] Iter:  320 overflow: 0.201 HPWL: 4134876
+[NesterovSolve] Iter:  330 overflow: 0.186 HPWL: 4190569
+[NesterovSolve] Iter:  340 overflow: 0.167 HPWL: 4236558
+[NesterovSolve] Iter:  350 overflow: 0.133 HPWL: 4293983
+[NesterovSolve] Iter:  360 overflow: 0.109 HPWL: 4297786
+[NesterovSolve] Finished with Overflow: 0.098462
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               104     390.37
+  Tap cell                                270     337.82
+  Inverter                                164     615.59
+  Sequential cell                         170    4426.75
+  Multi-Input combinational cell          348    3036.66
+  Total                                  1056    8807.20
+Writing OpenROAD database to '/home/dlugano/Cursos/PhysicalDesign/proj/pm32/runs/RUN_2025-03-11_14-49-33/23-openroad-globalplacementskipio/pm32.odb'…
+Writing netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pm32/runs/RUN_2025-03-11_14-49-33/23-openroad-globalplacementskipio/pm32.nl.v'…
+Writing powered netlist to '/home/dlugano/Cursos/PhysicalDesign/proj/pm32/runs/RUN_2025-03-11_14-49-33/23-openroad-globalplacementskipio/pm32.pnl.v'…
+Writing layout to '/home/dlugano/Cursos/PhysicalDesign/proj/pm32/runs/RUN_2025-03-11_14-49-33/23-openroad-globalplacementskipio/pm32.def'…
+Writing timing constraints to '/home/dlugano/Cursos/PhysicalDesign/proj/pm32/runs/RUN_2025-03-11_14-49-33/23-openroad-globalplacementskipio/pm32.sdc'…
